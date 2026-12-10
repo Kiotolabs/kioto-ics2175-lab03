@@ -1,51 +1,75 @@
+
 /*
  * Lab 03 - Week 9: Functions, scope and recursion
- * Name: <YOUR FULL NAME>
- * Reg: <YOUR REGISTRATION NUMBER>
+ * Name: Kennedy Musyoka Kyalo
+ * Reg: ENB211-0029/2025
  */
 #include <stdio.h>
 #include "functions.h"
 
-/* Implement every function declared in include/functions.h.
- * No main(), no scanf here - the trusted harness calls your functions.
- * Personal constants: TICKET_START, TICKET_STEP, FEE_BASE, FEE_HA. */
-
 double plot_area(double length, double width)
 {
-    return 0.0; /* TODO */
+    return length * width;
 }
 
 double tank_volume(double radius, double height)
 {
-    return 0.0; /* TODO: KIOTO_PI * r * r * h, then x 1000 for litres */
+    return KIOTO_PI * radius * radius * height * 1000.0;
 }
 
 double average3(double first, double second, double third)
 {
-    return 0.0; /* TODO */
+    return (first + second + third) / 3.0;
 }
 
 int clamp_pct(int value)
 {
-    return 0; /* TODO */
+    /* Keep percentage values within the valid 0 to 100 range. */
+    if (value < 0) {
+        return 0;
+    }
+
+    if (value > 100) {
+        return 100;
+    }
+
+    return value;
 }
 
 long factorial(int n)
 {
-    return 0; /* TODO: recursion required */
+    /* Stop recursion at the base cases to prevent infinite calls. */
+    if (n < 0) {
+        return -1;
+    }
+
+    if (n == 0 || n == 1) {
+        return 1;
+    }
+
+    return n * factorial(n - 1);
 }
 
 int next_ticket(void)
 {
-    return 0; /* TODO: a static local keeps its value between calls */
+    static int ticket = 840;
+
+    int current = ticket;
+    ticket += 3;
+
+    return current;
 }
 
 double season_fee(double hectares)
 {
-    return 0.0; /* TODO */
+    return 1800.0 + 450.0 * hectares;
 }
 
 void print_stars(int count)
 {
-    /* TODO */
+    for (int i = 0; i < count; i++) {
+        printf("*");
+    }
+
+    printf("\n");
 }
