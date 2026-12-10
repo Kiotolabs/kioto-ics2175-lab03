@@ -1,0 +1,57 @@
+# LECTURER ONLY - add to the official repo (Kiotolabs/kioto-ics2175-lab03) on main.
+# Run from Actions > "Trusted grading" > Run workflow, giving a PR number.
+# Needs repository secret KIOTO_SALT (any long random string, never shared).
+name: Trusted grading
+on:
+  workflow_dispatch:
+    inputs:
+      pr_number:
+        description: Pull request number to grade
+        required: true
+permissions:
+  contents: read
+  pull-requests: read
+jobs:
+  grade:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Trusted tools from main
+        uses: actions/checkout@v4
+        with: { ref: main, path: trusted, persist-credentials: false }
+      - name: Read PR metadata
+        id: pr
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ inputs.pr_number }}
+        run: |
+          gh api "repos/${{ github.repository }}/pulls/$PR" > pr.json
+          echo "actor=$(jq -r .user.login pr.json)" >> "$GITHUB_OUTPUT"
+          echo "head_ref=$(jq -r .head.ref pr.json)" >> "$GITHUB_OUTPUT"
+          echo "commits=$(jq -r .commits pr.json)" >> "$GITHUB_OUTPUT"
+      - name: Untrusted submission (PR head)
+        uses: actions/checkout@v4
+        with:
+          ref: refs/pull/${{ inputs.pr_number }}/head
+          path: submission
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Make hidden vectors (the ONLY step that sees the secret)
+        env:
+          KIOTO_SALT: ${{ secrets.KIOTO_SALT }}
+          KIOTO_ACTOR: ${{ steps.pr.outputs.actor }}
+        run: python trusted/tools/grader.py vectors --github "$KIOTO_ACTOR" --hidden --out vectors.json
+      - name: Grade (student code runs here - no secrets in this step)
+        env:
+          KIOTO_ACTOR: ${{ steps.pr.outputs.actor }}
+          KIOTO_HEAD_REF: ${{ steps.pr.outputs.head_ref }}
+          KIOTO_COMMITS: ${{ steps.pr.outputs.commits }}
+        run: |
+          python trusted/tools/grader.py grade --root submission --trusted-root trusted \
+            --vectors vectors.json --out "grade-pr${{ inputs.pr_number }}.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: grade-pr${{ inputs.pr_number }}
+          path: grade-pr${{ inputs.pr_number }}.json
