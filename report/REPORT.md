@@ -5,7 +5,7 @@
 **GitHub:** `akinyiochieng2006-bot`
 
 **Fork URL:** https://github.com/akinyiochieng2006-bot/kioto-ics2175-lab03
-**Pull request URL:** Pending — to be added after pushing the completed work and creating the pull request.
+**Pull request URL:** https://github.com/Kiotolabs/kioto-ics2175-lab03/pull/5
 
 ## 1. Objective
 
