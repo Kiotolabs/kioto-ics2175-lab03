@@ -4,7 +4,7 @@
 **Registration:** ENB211-0011/2024
 **GitHub:** Lawrencegitonga091-dot
 **Fork URL:** https://github.com/Lawrencegitonga091-dot/kioto-ics2175-lab03
-**Pull request URL:** To be added after creating the pull request.
+**Pull request URL:** https://github.com/Kiotolabs/kioto-ics2175-lab03/pull/6
 
 ## 1. Objective
 
@@ -56,3 +56,13 @@ The remaining tracing answers are recorded in `answers.json`.
 ## 5. Reflection
 
 The lab helped me understand how to break programming problems into smaller steps, validate input, use loops for repeated calculations and write reusable functions. Testing boundary cases was important for identifying errors. I also learned the importance of understanding data types, operator precedence and variable scope.
+
+## 6. Submission Details
+
+- **Pull Request:** [#6 – ICS 2175 Lab 03 Submission](https://github.com/Kiotolabs/kioto-ics2175-lab03/pull/6)
+- **Student:** Lawrence Gitonga
+- **Registration:** ENB211-0011/2024
+- **GitHub:** Lawrencegitonga091-dot
+- **Pull Request Status:** Open
+- **Target Branch:** main
+- **Source Branch:** student/ENB211-0011/2024/lab03
