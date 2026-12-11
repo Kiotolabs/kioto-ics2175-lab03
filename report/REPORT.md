@@ -4,7 +4,7 @@
 **Registration Number:** ENB211-0122/2025
 **GitHub:** `@ruthowiti19-netizen`
 **Fork URL:** https://github.com/ruthowiti19-netizen/kioto-ics2175-lab03
-**Pull request URL:** Pending
+**Pull request URL:** https://github.com/Kiotolabs/kioto-ics2175-lab03/pull/4
 
 ## 1. Objective
 
