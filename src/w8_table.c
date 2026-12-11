@@ -19,15 +19,16 @@ int main(void)
         return 1;
     }
 
-    for (int r = 1; r <= rows; r++) {            /* outer loop: rows */
-        printf("Row %d:", r);
-        for (int c = 1; c <= cols; c++) {        /* inner loop: columns */
-            int cell = r * c + GRID_K;
+    for (int row = 1; row <= rows; row++) {          /* outer loop: rows */
+        printf("Row %d:", row);
+        for (int col = 1; col <= cols; col++) {      /* inner loop: columns */
+            int cell = row * col + GRID_K;           /* value of this cell */
             printf(" %d", cell);
-            sum += cell;
+            sum += cell;                             /* add cell to the total */
         }
-        printf("\n");
+        printf("\n");                                /* end of this row */
     }
+
     printf("Sum: %d\n", sum);
     return 0;
 }
