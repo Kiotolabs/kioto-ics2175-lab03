@@ -22,17 +22,20 @@ int main(void)
     int skipped = 0;
     int wet_days = 0;
 
+    /* Continue reading measurements until input ends or the sentinel appears. */
     while (scanf("%lf", &rainfall) == 1) {
         if (rainfall == SENTINEL) {
             break;
         }
 
+        /* Skip values that are non-finite or outside the valid rainfall range. */
         if (!isfinite(rainfall) ||
             rainfall < 0.0 || rainfall > CAP_MM) {
             skipped++;
             continue;
         }
 
+        /* Update the valid-day count, running total and wet-day count. */
         total += rainfall;
         days++;
 
@@ -40,6 +43,7 @@ int main(void)
             wet_days++;
         }
 
+        /* Initialize the maximum on the first valid day, then track larger values. */
         if (days == 1 || rainfall > maximum) {
             maximum = rainfall;
         }

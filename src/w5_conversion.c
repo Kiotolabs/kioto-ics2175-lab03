@@ -14,6 +14,7 @@ int main(void)
     const double CUBIC_METRES_PER_MM_PER_HA = 10.0;
     const double LITRES_PER_M3 = 1000.0;
 
+    /* Read the rainfall measurement supplied by the user. */
     double rainfall_mm;
 
     if (scanf("%lf", &rainfall_mm) != 1 || !isfinite(rainfall_mm)) {
@@ -21,9 +22,11 @@ int main(void)
         return 1;
     }
 
+    /* Convert rainfall depth over the plot into cubic metres. */
     const double volume_m3 =
         rainfall_mm * PLOT_HA * CUBIC_METRES_PER_MM_PER_HA;
 
+    /* Convert cubic metres into litres and millimetres into inches. */
     const double litres = volume_m3 * LITRES_PER_M3;
     const double inches = rainfall_mm / MM_PER_INCH;
 

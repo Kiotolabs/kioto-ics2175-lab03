@@ -14,6 +14,7 @@ int main(void)
     double value;
     double result;
 
+    /* Read the menu option and its numeric value. */
     if (scanf(" %c", &choice) != 1 ||
         scanf("%lf", &value) != 1 ||
         !isfinite(value)) {
@@ -21,8 +22,10 @@ int main(void)
         return 1;
     }
 
+    /* Normalize the choice so lowercase and uppercase both work. */
     choice = (char)toupper((unsigned char)choice);
 
+    /* Select the conversion formula associated with the menu option. */
     switch (choice) {
         case 'P':
             result = value * 9.0 / 5.0 + 32.0;

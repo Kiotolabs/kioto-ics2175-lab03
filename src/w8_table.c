@@ -14,21 +14,25 @@ int main(void)
     int cols;
     int sum = 0;
 
+    /* Read the requested number of rows and columns. */
     if (scanf("%d %d", &rows, &cols) != 2) {
         printf("Error: invalid size\n");
         return 1;
     }
 
+    /* Both dimensions must be within the inclusive range of 1 to 9. */
     if (rows < 1 || rows > 9 || cols < 1 || cols > 9) {
         printf("Error: invalid size\n");
         return 1;
     }
 
-    for (int r = 1; r <= rows; r++) {
-        printf("Row %d:", r);
+    /* The outer loop generates one complete row at a time. */
+    for (int row = 1; row <= rows; row++) {
+        printf("Row %d:", row);
 
-        for (int c = 1; c <= cols; c++) {
-            int cell = r * c + GRID_K;
+        /* The inner loop calculates every column in the current row. */
+        for (int column = 1; column <= cols; column++) {
+            int cell = row * column + GRID_K;
 
             printf(" %d", cell);
             sum += cell;

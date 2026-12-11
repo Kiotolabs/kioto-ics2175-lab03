@@ -19,6 +19,7 @@ int main(void)
     int fert_bags;
     double labour_hours;
 
+    /* Reject unreadable or negative quantities before calculating costs. */
     if (scanf("%d %d %lf", &seeds_kg, &fert_bags, &labour_hours) != 3 ||
         seeds_kg < 0 || fert_bags < 0 ||
         !isfinite(labour_hours) || labour_hours < 0.0) {
@@ -26,15 +27,18 @@ int main(void)
         return 1;
     }
 
+    /* Calculate the individual costs using the assigned unit prices. */
     const double seed_cost = seeds_kg * SEED_PRICE;
     const double fert_cost = fert_bags * FERT_PRICE;
     const double labour_cost = labour_hours * LABOUR_RATE;
 
+    /* Accumulate each cost into the subtotal using compound assignment. */
     double subtotal = 0.0;
     subtotal += seed_cost;
     subtotal += fert_cost;
     subtotal += labour_cost;
 
+    /* Apply VAT to the subtotal to obtain the final payable amount. */
     const double vat = subtotal * VAT_RATE;
     const double total = subtotal + vat;
 

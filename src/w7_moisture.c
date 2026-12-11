@@ -16,16 +16,19 @@ int main(void)
     int moisture;
     int temperature;
 
+    /* Read moisture percentage and temperature. */
     if (scanf("%d %d", &moisture, &temperature) != 2) {
         printf("Error: invalid input\n");
         return 1;
     }
 
+    /* Moisture must be within the inclusive range of 0 to 100. */
     if (moisture < 0 || moisture > 100) {
         printf("Error: out of range\n");
         return 1;
     }
 
+    /* Determine the moisture class using the personal thresholds. */
     const char *classification;
 
     if (moisture < T_DRY) {
@@ -38,6 +41,7 @@ int main(void)
         classification = "Wet";
     }
 
+    /* Irrigation is needed when dry, or when low and sufficiently warm. */
     const int irrigate =
         moisture < T_DRY ||
         (moisture < T_LOW && temperature >= TEMP_MIN);

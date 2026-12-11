@@ -4,7 +4,7 @@
 **Registration Number:** ENB211-0018/2025
 **GitHub:** njoguvictor91-a11y
 **Fork URL:** https://github.com/njoguvictor91-a11y/kioto-ics2175-lab03
-**Pull Request URL:** To be added after creating the pull request.
+**Pull Request URL:** https://github.com/Kiotolabs/kioto-ics2175-lab03/pull/10
 
 ## 1. Objective
 
@@ -25,7 +25,9 @@ Another objective was to improve code quality through meaningful variable names,
 
 The programs were compiled using:
 
-`gcc -std=c11 -Wall -Wextra -Wpedantic -Werror`
+```bash
+gcc -std=c11 -Wall -Wextra -Wpedantic -Werror
+```
 
 These compiler options helped identify warnings and maintain compliance with the C11 standard.
 
