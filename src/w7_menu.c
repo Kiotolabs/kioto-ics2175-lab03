@@ -1,17 +1,39 @@
 /*
  * Lab 03 - Week 7: Menu with switch
- * Name: <YOUR FULL NAME>
- * Reg: <YOUR REGISTRATION NUMBER>
+ * Name: NJOROGE GORGINA WANJIRU
+ * Reg: ENB211-0009/2025
  */
 #include <stdio.h>
 
-/* Input (one per line): a menu letter (char), then a value (double).
- * Your three personal letters are in MY_TASKS.md. Upper AND lower case work.
- *   letter 1: Celsius -> Fahrenheit   (c * 9 / 5 + 32)
- *   letter 2: millimetres -> inches   (mm / 25.4)
- *   letter 3: hectares -> acres       (ha * 2.47105)
- * Print "Result: <value, 2 decimals>". Any other letter: "Error: invalid choice". */
 int main(void)
 {
+    char choice;
+    double value, result;
+
+    scanf(" %c", &choice);
+    scanf("%lf", &value);
+
+    switch (choice)
+    {
+             case 'M':
+             case'm':
+                result = (value * 9.0 / 5.0) + 32;
+                printf("result: %.2f\n", result);
+                break;
+            case 'W':
+            case 'w':
+                result = value / 25.4;
+                printf("result: %.2f\n",result);
+                break;
+            case 'K':
+            case 'k':
+                result = value * 2.47105;
+                printf("result: %.2f\n", result);
+                break;
+
+            default:
+                printf("error: invalid choice\n");
+    }
+
     return 0;
 }
