@@ -1,7 +1,7 @@
 /*
  * Lab 03 - Week 9: Functions, scope and recursion
  * Name: SADDIMBAH PHAIZARD
- * Reg: enb211 0060/2025
+ * Reg: ENB211-0060-2025
  */
 /* Function implementations for Lab 03 */
 #include <stdio.h>

@@ -1,7 +1,7 @@
 /*
  * Lab 03 - Week 8: Sentinel loop and accumulators
  * Name: SADDIMBAH PHAIZARD
- * Reg: enb211 0060/2025
+ * Reg: ENB211-0060-2025
  */
 
 #include <stdio.h>
