@@ -1,7 +1,7 @@
 /*
  * Lab 03 - Week 5: Data types, casting and validation
- * Name: <YOUR FULL NAME>
- * Reg: <YOUR REGISTRATION NUMBER>
+ * Name: <PHILIP ONYANGO>
+ * Reg: <ENB211-0048/2025>
  */
 #include <stdio.h>
 
@@ -14,8 +14,45 @@
  *   Remainder:    total_kg % bag_count
  *   Bags_needed:  bags of BAG_KG needed, rounded UP (your personal BAG_KG)
  *   Ascii:        numeric code of crop_code
- *   Next:         the character after crop_code */
+ *   Next:         the character after crop_code
+*/
+
+#define BAG_KG 35
+
 int main(void)
 {
+    int total_kg;
+    int bag_count;
+    char crop_code;
+
+    printf("Enter total kg:\n");
+
+    if (scanf("%d", &total_kg) != 1)
+    {
+        printf("Invalid input\n");
+        return 1;
+    }
+
+    printf("Enter bag count:\n");
+
+    if (scanf("%d", &bag_count) != 1)
+    {
+        printf("Invalid input\n");
+        return 1;
+    }
+
+    printf("Enter crop code:\n");
+
+    if (scanf(" %c", &crop_code) != 1)
+    {
+        printf("Invalid input\n");
+        return 1;
+    }
+
+    printf("You entered: %d, %d, %c\n",
+           total_kg, bag_count, crop_code);
+
     return 0;
 }
+
+
