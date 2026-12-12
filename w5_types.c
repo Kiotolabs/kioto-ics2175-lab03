@@ -1,7 +1,7 @@
 /*
  * Lab 03 - Week 5: Data types, casting and validation
  * Name: Saddimbah Phaizard
- * Reg: ENB211 0060/2025
+ * Reg: enb211 0060/2025
  */
 
 #include <stdio.h>
