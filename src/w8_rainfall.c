@@ -1,7 +1,7 @@
 /*
  * Lab 03 - Week 8: Sentinel loop and accumulators
- * Name: Saddimbah Phaizard
- * Reg: ENB211-0060/2025
+ * Name: SADDIMBAH PHAIZARD
+ * Reg: ENB211 0060/2025
  */
 
 #include <stdio.h>
@@ -28,6 +28,7 @@ int main(void)
             break;
         }
 
+        /* Ignore invalid rainfall readings */
         if (rain < 0 || rain > CAP_MM)
         {
             skipped++;
@@ -48,6 +49,7 @@ int main(void)
         }
     }
 
+    /* Display rainfall statistics */
     printf("Days: %d\n", days);
     printf("Skipped: %d\n", skipped);
     printf("Total: %.2f\n", total);

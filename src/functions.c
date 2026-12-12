@@ -3,10 +3,10 @@
  * Name: SADDIMBAH PHAIZARD
  * Reg: ENB211 0060/2025
  */
-
+/* Function implementations for Lab 03 */
 #include <stdio.h>
 #include "functions.h"
-
+/* Calculate rectangular plot area */
 double plot_area(double length, double width)
 {
     return length * width;
@@ -32,7 +32,7 @@ int clamp_pct(int value)
 
     return value;
 }
-
+/* Recursive factorial calculation */
 long factorial(int n)
 {
     if (n < 0)

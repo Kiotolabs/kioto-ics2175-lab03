@@ -29,19 +29,19 @@ int main(void)
     }
 
     /* Generate grid using nested loops */
-    for (int r = 1; r <= rows; r++)
+    for (int row = 1; row <= rows; row++)
+{
+    printf("Row %d:", row);
+
+    for (int col = 1; col <= cols; col++)
     {
-        printf("Row %d:", r);
-
-        for (int c = 1; c <= cols; c++)
-        {
-            int value = r * c + GRID_K;
-            printf(" %d", value);
-            sum += value;
-        }
-
-        printf("\n");
+        int value = row * col + GRID_K;
+        printf(" %d", value);
+        sum += value;
     }
+
+    printf("\n");
+}
 
     /* Print total sum */
     printf("Sum: %d\n", sum);

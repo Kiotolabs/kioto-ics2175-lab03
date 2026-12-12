@@ -1,13 +1,14 @@
 /*
  * Lab 03 - Week 7: Menu with switch
- * Name: Saddimbah Phaizard
- * Reg: ENB211-0060/2025
+ * Name: SADDIMBAH PHAIZARD
+ * Reg: ENB211 0060/2025
  */
 
 #include <stdio.h>
 
 int main(void)
 {
+    /* Read menu choice and value */
     char choice;
     double value;
     double result;
@@ -19,6 +20,7 @@ int main(void)
         return 1;
     }
 
+    /* Perform selected conversion */
     switch (choice)
     {
         case 'P':
@@ -39,6 +41,7 @@ int main(void)
             printf("Result: %.2f\n", result);
             break;
 
+        /* Handle invalid menu selections */
         default:
             printf("Error: invalid choice\n");
     }
