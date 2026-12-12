@@ -5,10 +5,6 @@
  */
 #include <stdio.h>
 
-#define SENTINEL -9
-#define CAP_MM 180
-#define WET_MM 7
-
 /* Read daily rainfall values (double) until you read your personal SENTINEL.
  * A value is VALID when 0 <= value <= CAP_MM. Other values are skipped (not counted).
  * Ignore anything after the sentinel. Print:
@@ -17,34 +13,5 @@
  *   Wet_days: valid days with value >= WET_MM */
 int main(void)
 {
-    double val, total = 0.0, max_val = 0.0;
-    int days = 0, skipped = 0, wet_days = 0;
-    while (scanf("%lf", &val) == 1){
-            if ((int)val == SENTINEL && val == (double)SENTINEL){
-                    break;
-            }
-            if (val < 0.0 || val > (double)CAP_MM){
-                    skipped++;
-            continue;
-            }
-            if (days == 0 || val > max_val){
-                    max_val = val;
-            }
-            if (val>= (double)WET_MM){
-                    wet_days++;
-            }
-            total += val;
-            days++;
-    }
-
-    double avg = (days > 0) ? (total / days) : 0.0;
-    double out_max = (days > 0) ? max_val : 0.0;
-
-    printf("Days: %d\n", days);
-    printf("Skipped: %d\n", skipped);
-    printf("Total: %.2f\n", total);
-    printf("Average: %.,2f\n", avg);
-    printf("Max: %.2f\n", out_max);
-    printf("Wet_days: %d\n", wet_days);
     return 0;
 }

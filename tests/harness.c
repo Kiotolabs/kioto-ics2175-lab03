@@ -1,7 +1,7 @@
 /* Trusted test harness - do not edit. Calls your functions.c with graded inputs. */
 #include <stdio.h>
 #include <string.h>
-#include "../include/functions.h"
+#include "functions.h"
 
 int main(void)
 {
