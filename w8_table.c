@@ -3,44 +3,46 @@
  * Name: Saddimbah Phaizard
  * Reg: ENB211-0060/2025
  */
-
+ 
 #include <stdio.h>
-
+ 
 #define GRID_K 3
-
+ 
 int main(void)
 {
     int rows, cols;
     int sum = 0;
-
+ 
+    /* Read grid dimensions */
     if (scanf("%d", &rows) != 1 ||
         scanf("%d", &cols) != 1)
     {
         printf("Error: invalid size\n");
         return 1;
     }
-
+ 
     if (rows < 1 || rows > 9 || cols < 1 || cols > 9)
     {
         printf("Error: invalid size\n");
         return 1;
     }
-
-    for (int r = 1; r <= rows; r++)
+ 
+    /* Generate grid using nested loops */
+    for (int row = 1; row <= rows; row++)
     {
-        printf("Row %d:", r);
-
-        for (int c = 1; c <= cols; c++)
+        printf("Row %d:", row);
+ 
+        for (int col = 1; col <= cols; col++)
         {
-            int value = r * c + GRID_K;
+            int value = row * col + GRID_K;
             printf(" %d", value);
             sum += value;
         }
-
+ 
         printf("\n");
     }
-
+ 
     printf("Sum: %d\n", sum);
-
+ 
     return 0;
 }

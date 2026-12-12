@@ -8,6 +8,7 @@
 
 int main(void)
 {
+    /* Read menu choice and value */
     char choice;
     double value;
     double result;
@@ -19,6 +20,7 @@ int main(void)
         return 1;
     }
 
+    /* Perform selected conversion */
     switch (choice)
     {
         case 'P':

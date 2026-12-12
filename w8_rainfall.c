@@ -1,5 +1,5 @@
 /*
- * Lab 03 - Week 8: Sentinel-controlled loop
+ * Lab 03 - Week 8: Sentinel loop and accumulators
  * Name: Saddimbah Phaizard
  * Reg: ENB211-0060/2025
  */
@@ -20,6 +20,7 @@ int main(void)
     double total = 0.0;
     double max = 0.0;
 
+    /* Read rainfall values until sentinel */
     while (scanf("%lf", &rain) == 1)
     {
         if (rain == SENTINEL)
@@ -47,6 +48,7 @@ int main(void)
         }
     }
 
+    /* Display rainfall statistics */
     printf("Days: %d\n", days);
     printf("Skipped: %d\n", skipped);
     printf("Total: %.2f\n", total);
