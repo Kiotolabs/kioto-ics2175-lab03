@@ -14,5 +14,37 @@
  * On bad input print "Error: invalid input" and stop. */
 int main(void)
 {
+    double rainfall;
+    double area;
+    double volume_m3;
+    double litres;
+    double inches;
+
+    /* Read rainfall in millimetres */
+    printf("Enter rainfall in mm: ");
+
+    if (scanf("%lf", &rainfall) != 1 || rainfall < 0)
+    {
+        printf("Error: invalid input\n");
+        return 1;
+    }
+
+    /* Convert plot area from hectares to square metres */
+    area = PLOT_HA * 10000.0;
+
+    /* Calculate water volume in cubic metres */
+    volume_m3 = area * (rainfall / 1000.0);
+
+    /* Convert cubic metres into litres */
+    litres = volume_m3 * 1000.0;
+
+    /* Convert rainfall from millimetres to inches */
+    inches = rainfall / 25.4;
+
+    /* Display calculated results */
+    printf("Volume_m3: %.2f\n", volume_m3);
+    printf("Litres: %.2f\n", litres);
+    printf("Inches: %.2f\n", inches);
+
     return 0;
 }
