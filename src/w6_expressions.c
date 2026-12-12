@@ -28,7 +28,6 @@ int main(void)
         scanf("%lf", &labour_hours) != 1) {
         return 1;
     }
-
     double seed_cost = seeds_kg * (double)SEED_PRICE;
     double fert_cost = fert_bags * (double)FERT_PRICE;
     double labour_cost = labour_hours * LABOUR_RATE;
