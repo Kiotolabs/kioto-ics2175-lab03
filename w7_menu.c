@@ -1,7 +1,7 @@
 /*
  * Lab 03 - Week 7: Menu with switch
  * Name: Saddimbah Phaizard
- * Reg: ENB211-0060/2025
+ * Reg: ENB211 0060/2025
  */
 
 #include <stdio.h>
