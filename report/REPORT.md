@@ -5,8 +5,7 @@
 **Registration Number:** ENB211-0026/2024  
 **GitHub Username:** valentinemutiso-prog  
 **Fork URL:** https://github.com/valentinemutiso-prog/kioto-ics2175-lab03  
-**Pull Request URL:** To be added after creating the pull request.
-
+**Pull Request URL:** https://github.com/Kiotolabs/kioto-ics2175-lab03/pull/16
 ## 1. Objective
 
 The objective of this laboratory was to strengthen my understanding of C programming concepts covered in Weeks 5 to 9. These included variables, constants, data types, type casting, operators, expressions, selection statements, switch statements, loops, arrays of calculations, functions, scope and recursion.
