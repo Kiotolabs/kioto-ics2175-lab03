@@ -28,7 +28,6 @@ int main(void)
         printf("Error: invalid input\n");
         return 1;
     }
-
     if (scanf("%d", &bag_count) != 1 || bag_count <= 0) {
         printf("Error: invalid input\n");
         return 1;
