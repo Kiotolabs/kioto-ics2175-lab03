@@ -1,17 +1,51 @@
+
 /*
  * Lab 03 - Week 7: Menu with switch
- * Name: <YOUR FULL NAME>
- * Reg: <YOUR REGISTRATION NUMBER>
+ * Name: Anne Favour Ouma
+ * Reg: enb211-0017/2025
  */
-#include <stdio.h>
 
-/* Input (one per line): a menu letter (char), then a value (double).
- * Your three personal letters are in MY_TASKS.md. Upper AND lower case work.
- *   letter 1: Celsius -> Fahrenheit   (c * 9 / 5 + 32)
- *   letter 2: millimetres -> inches   (mm / 25.4)
- *   letter 3: hectares -> acres       (ha * 2.47105)
- * Print "Result: <value, 2 decimals>". Any other letter: "Error: invalid choice". */
+#include <stdio.h>
+#include <ctype.h>
+#include <math.h>
+
 int main(void)
 {
+    char choice;
+    double value;
+    double result;
+
+    /* Read the menu choice and value, rejecting invalid input. */
+    if (scanf(" %c %lf", &choice, &value) != 2 ||
+        !isfinite(value)) {
+        printf("Error: invalid input\n");
+        return 1;
+    }
+
+    /* Convert the menu choice to uppercase for easier matching. */
+    choice = (char)toupper((unsigned char)choice);
+
+    /* Perform the conversion selected by the user. */
+    switch (choice) {
+        case 'X':
+            result = value * 9.0 / 5.0 + 32.0;
+            break;
+
+        case 'G':
+            result = value / 25.4;
+            break;
+
+        case 'Z':
+            result = value * 2.47105;
+            break;
+
+        default:
+            printf("Error: invalid choice\n");
+            return 1;
+    }
+
+    /* Display the conversion result to two decimal places. */
+    printf("Result: %.2f\n", result);
+
     return 0;
 }
