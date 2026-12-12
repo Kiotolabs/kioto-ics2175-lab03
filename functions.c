@@ -1,7 +1,7 @@
 /*
  * Lab 03 - Week 9: Functions, scope and recursion
- * Name: Saddimbah Phaizard
- * Reg: ENB211-0060/2025
+ * Name: SADDIMBAH PHAIZARD
+ * Reg: ENB211 0060/2025
  */
 
 #include <stdio.h>
@@ -14,7 +14,7 @@ double plot_area(double length, double width)
 
 double tank_volume(double radius, double height)
 {
-    return 3.141592653589793 * radius * radius * height * 1000.0;
+    return KIOTO_PI * radius * radius * height * 1000.0;
 }
 
 double average3(double first, double second, double third)
@@ -60,9 +60,9 @@ double season_fee(double hectares)
 
 void print_stars(int count)
 {
-    int i;
+    int index;
 
-    for (i = 0; i < count; i++)
+    for (index = 0; index < count; index++)
     {
         printf("*");
     }
