@@ -1,17 +1,78 @@
+
 /*
  * Lab 03 - Week 8: Sentinel-controlled loop
- * Name: <YOUR FULL NAME>
- * Reg: <YOUR REGISTRATION NUMBER>
+ * Name: Brian Kibet Kipnakiy
+ * Reg: ENB211-0036/2025
  */
+
 #include <stdio.h>
 
-/* Read daily rainfall values (double) until you read your personal SENTINEL.
- * A value is VALID when 0 <= value <= CAP_MM. Other values are skipped (not counted).
- * Ignore anything after the sentinel. Print:
- *   Days: valid count      Skipped: skipped count
- *   Total / Average / Max  (2 decimals; 0.00 when there are no valid days)
- *   Wet_days: valid days with value >= WET_MM */
+/* Personal rainfall limits and sentinel value. */
+#define SENTINEL -6
+#define CAP_MM 160
+#define WET_MM 6
+
 int main(void)
 {
+    double rainfall;
+    double total = 0.0;
+    double maximum = 0.0;
+    double average;
+
+    int days = 0;
+    int skipped = 0;
+    int wet_days = 0;
+    int first_valid = 1;
+
+    /* Read rainfall measurements until the sentinel is entered. */
+    while (scanf("%lf", &rainfall) == 1)
+    {
+        if (rainfall == SENTINEL)
+        {
+            break;
+        }
+
+        /* Skip values outside the permitted range. */
+        if (rainfall < 0.0 || rainfall > CAP_MM)
+        {
+            skipped++;
+            continue;
+        }
+
+        /* Accumulate valid rainfall measurements. */
+        total += rainfall;
+        days++;
+
+        if (first_valid || rainfall > maximum)
+        {
+            maximum = rainfall;
+            first_valid = 0;
+        }
+
+        if (rainfall >= WET_MM)
+        {
+            wet_days++;
+        }
+    }
+
+    /* Calculate the average when valid measurements exist. */
+    if (days > 0)
+    {
+        average = total / days;
+    }
+    else
+    {
+        average = 0.0;
+        maximum = 0.0;
+    }
+
+    /* Display the rainfall summary. */
+    printf("Days: %d\n", days);
+    printf("Skipped: %d\n", skipped);
+    printf("Total: %.2f\n", total);
+    printf("Average: %.2f\n", average);
+    printf("Max: %.2f\n", maximum);
+    printf("Wet_days: %d\n", wet_days);
+
     return 0;
 }

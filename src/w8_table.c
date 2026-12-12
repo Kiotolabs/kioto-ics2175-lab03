@@ -1,16 +1,57 @@
+
 /*
  * Lab 03 - Week 8: Nested loops
- * Name: <YOUR FULL NAME>
- * Reg: <YOUR REGISTRATION NUMBER>
+ * Name: Brian Kibet Kipnakiy
+ * Reg: ENB211-0036/2025
  */
+
 #include <stdio.h>
 
-/* Input (one per line): rows, cols. Both must be 1..9, else print
- *   Error: invalid size
- * Otherwise print one line per row:   Row 1: v v v ...
- * where the cell in row r, column c is  r * c + GRID_K  (your personal GRID_K),
- * then a final line   Sum: <total of every cell> */
+/* Personal value added to every table cell. */
+#define GRID_K 8
+
 int main(void)
 {
+    int rows;
+    int cols;
+    int row;
+    int col;
+    int value;
+    int sum = 0;
+
+    /* Read the number of rows and columns. */
+    if (scanf("%d", &rows) != 1 ||
+        scanf("%d", &cols) != 1)
+    {
+        printf("Error: invalid size\n");
+        return 1;
+    }
+
+    /* Validate the table dimensions. */
+    if (rows < 1 || rows > 9 || cols < 1 || cols > 9)
+    {
+        printf("Error: invalid size\n");
+        return 1;
+    }
+
+    /* Generate the table using nested loops. */
+    for (row = 1; row <= rows; row++)
+    {
+        printf("Row %d:", row);
+
+        for (col = 1; col <= cols; col++)
+        {
+            value = row * col + GRID_K;
+            printf(" %d", value);
+
+            sum += value;
+        }
+
+        printf("\n");
+    }
+
+    /* Display the sum of all table cells. */
+    printf("Sum: %d\n", sum);
+
     return 0;
 }
