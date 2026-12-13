@@ -16,10 +16,12 @@ int main(void)
 {
     char choice;
     double value, result;
+     //Read the menu selection character and numeric value
     if(scanf(" %c %lf", &choice, &value) !=2){
             printf("Error: invalid choice\n");
     return 1;
     }
+    //Handle menu options with switch and print formatted output
     switch(choice){
     case 'N':
     case 'n':

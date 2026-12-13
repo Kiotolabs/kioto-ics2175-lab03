@@ -15,13 +15,13 @@
 int main(void)
 {
     int rows, cols;
-
+//Read the number of table rows from input
     if (scanf("%d %d", &rows, &cols) !=2||
         rows < 1 || rows > 9 || cols < 1 || cols > 9){
                 printf("Error: invalid size\n");
     return 1;
         }
-
+//Generate and print each rowof the table
         long sum = 0;
         for (int r =1; r <= rows; r++){
                 printf("Row %d:", r);

@@ -20,6 +20,7 @@ int main(void)
     double val, total = 0.0, max_val = 0.0;
     int days = 0, skipped = 0, wet_days = 0;
     while (scanf("%lf", &val) == 1){
+            /* Stop at the sentinel or skip out-of-range values*/
             if ((int)val == SENTINEL && val == (double)SENTINEL){
                     break;
             }
@@ -27,6 +28,7 @@ int main(void)
                     skipped++;
             continue;
             }
+    /*Accumulate valid rainfall readings and track max/wet days*/
             if (days == 0 || val > max_val){
                     max_val = val;
             }

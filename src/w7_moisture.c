@@ -21,12 +21,12 @@
 int main(void)
 {
     int moisture, temp;
-
+//Read moisture and temperature values from input
     if(scanf("%d %d", &moisture, &temp) !=2 || moisture < 0 || moisture > 100){
             printf("Error: out of range\n");
     return 1;
     }
-
+// Evaluating using the if/else if function
     const char *soil_class;
     if (moisture < T_DRY){
             soil_class = "Dry";
