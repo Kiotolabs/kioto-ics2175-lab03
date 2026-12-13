@@ -1,7 +1,7 @@
 /*
  * Lab 03 - Week 8: Sentinel-controlled loop
- * Name: <YOUR FULL NAME>
- * Reg: <YOUR REGISTRATION NUMBER>
+ * Name: Mwaniki Jonathan Maritawa
+ * Reg: ENB211-0031/2025
  */
 #include <stdio.h>
 
@@ -43,7 +43,7 @@ int main(void)
     printf("Days: %d\n", days);
     printf("Skipped: %d\n", skipped);
     printf("Total: %.2f\n", total);
-    printf("Average: %.,2f\n", avg);
+    printf("Average: %.2f\n", avg);
     printf("Max: %.2f\n", out_max);
     printf("Wet_days: %d\n", wet_days);
     return 0;
