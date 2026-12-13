@@ -1,4 +1,3 @@
-
 /*
  * Lab 03 - Week 8: Sentinel-controlled loop
  * Name: Mariana Akoth Juma
@@ -21,13 +20,16 @@ int main(void)
     int skipped = 0;
     int wet_days = 0;
 
+    /* Read daily rainfall readings until sentinel value is encountered */
     while (scanf("%lf", &rainfall) == 1 && rainfall != SENTINEL) {
 
+        /* Ignore out-of-range readings without stopping the loop */
         if (rainfall < 0 || rainfall > CAP_MM) {
             skipped++;
             continue;
         }
 
+        /* Update valid day count, cumulative rainfall, maximum, and wet day count */
         days++;
         total += rainfall;
 
@@ -40,6 +42,7 @@ int main(void)
         }
     }
 
+    /* Compute mean rainfall only if at least one valid reading was recorded */
     if (days > 0) {
         average = total / days;
     }

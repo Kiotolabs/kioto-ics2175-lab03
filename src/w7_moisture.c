@@ -1,4 +1,3 @@
-
 /*
  * Lab 03 - Week 7: Selection with if / else-if
  * Name: Mariana Akoth Juma
@@ -16,6 +15,7 @@ int main(void)
     int moisture;
     int temperature;
 
+    /* Read moisture and temperature values and verify valid moisture bounds [0, 100] */
     if (scanf("%d", &moisture) != 1 ||
         scanf("%d", &temperature) != 1) {
         printf("Error: out of range\n");
@@ -27,6 +27,7 @@ int main(void)
         return 1;
     }
 
+    /* Classify soil moisture level and determine irrigation recommendation */
     if (moisture < T_DRY) {
         printf("Class: Dry\n");
         printf("Irrigate: Yes\n");
@@ -34,6 +35,7 @@ int main(void)
     else if (moisture < T_LOW) {
         printf("Class: Low\n");
 
+        /* Irrigate low-moisture soil only when temperature reaches threshold */
         if (temperature >= TEMP_MIN) {
             printf("Irrigate: Yes\n");
         }

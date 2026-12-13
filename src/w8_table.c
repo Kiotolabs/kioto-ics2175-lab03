@@ -1,4 +1,3 @@
-
 /*
  * Lab 03 - Week 8: Nested loops
  * Name: Mariana Akoth Juma
@@ -14,6 +13,7 @@ int main(void)
     int cols;
     int sum = 0;
 
+    /* Read and validate grid dimensions within [1, 9] */
     if (scanf("%d", &rows) != 1 ||
         scanf("%d", &cols) != 1 ||
         rows < 1 || rows > 9 ||
@@ -22,11 +22,12 @@ int main(void)
         return 1;
     }
 
-    for (int r = 1; r <= rows; r++) {
-        printf("Row %d:", r);
+    /* Iterate through each row and column to compute cell values and total sum */
+    for (int row = 1; row <= rows; row++) {
+        printf("Row %d:", row);
 
-        for (int c = 1; c <= cols; c++) {
-            int value = r * c + GRID_K;
+        for (int col = 1; col <= cols; col++) {
+            int value = row * col + GRID_K;
 
             printf(" %d", value);
             sum += value;

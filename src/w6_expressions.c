@@ -1,4 +1,3 @@
-
 /*
  * Lab 03 - Week 6: Operators and expressions
  * Name: Mariana Akoth Juma
@@ -17,6 +16,7 @@ int main(void)
     int fert_bags;
     double labour_hours;
 
+    /* Read and validate non-negative quantities for seeds, fertilizer, and labour */
     if (scanf("%d", &seeds_kg) != 1 ||
         scanf("%d", &fert_bags) != 1 ||
         scanf("%lf", &labour_hours) != 1 ||
@@ -25,6 +25,7 @@ int main(void)
         return 1;
     }
 
+    /* Calculate individual input costs and accumulate subtotal */
     double seed_cost = seeds_kg * SEED_PRICE;
     double fert_cost = fert_bags * FERT_PRICE;
     double labour_cost = labour_hours * LABOUR_RATE;
@@ -34,6 +35,7 @@ int main(void)
     subtotal += fert_cost;
     subtotal += labour_cost;
 
+    /* Apply 16% VAT and compute full seed packs plus leftover kilograms */
     double vat = subtotal * 0.16;
     double total = subtotal + vat;
 

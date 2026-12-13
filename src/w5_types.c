@@ -1,4 +1,3 @@
-
 /*
  * Lab 03 - Week 5: Data types, casting and validation
  * Name: Mariana Akoth Juma
@@ -14,6 +13,7 @@ int main(void)
     int bag_count;
     char crop_code;
 
+    /* Read and validate harvest mass, bag count, and crop code */
     if (scanf("%d", &total_kg) != 1 ||
         scanf("%d", &bag_count) != 1 ||
         scanf(" %c", &crop_code) != 1 ||
@@ -22,11 +22,13 @@ int main(void)
         return 1;
     }
 
+    /* Compute integer division, real average via casting, remainder, and ceiling bag count */
     int average_int = total_kg / bag_count;
     double average_real = (double) total_kg / bag_count;
     int remainder = total_kg % bag_count;
     int bags_needed = (total_kg + BAG_KG - 1) / BAG_KG;
 
+    /* Print numeric statistics and character ASCII conversions */
     printf("Average_int: %d\n", average_int);
     printf("Average_real: %.2f\n", average_real);
     printf("Remainder: %d\n", remainder);
