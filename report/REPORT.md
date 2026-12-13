@@ -2,7 +2,7 @@
 
 **Name / Reg / GitHub:** John Chege / ENB211-0004/2025 / kamurijohn30-dot
 **Fork URL:** https://github.com/kamurijohn30-dot/kioto-ics2175-lab03
-**Pull request URL:** To be added after the pull request is created.
+**Pull request URL:** https://github.com/Kiotolabs/kioto-ics2175-lab03/pull/28
 
 ## 1. Objective
 
