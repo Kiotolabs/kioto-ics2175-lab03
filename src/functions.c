@@ -1,51 +1,80 @@
 /*
- * Lab 03 - Week 9: Functions, scope and recursion
- * Name: <YOUR FULL NAME>
- * Reg: <YOUR REGISTRATION NUMBER>
+ * Name: Joseph Kimani
+ * Reg: ENB211-0023/2025
+ * File: src/functions.c
  */
 #include <stdio.h>
-#include "functions.h"
+#include "../include/functions.h"
 
-/* Implement every function declared in include/functions.h.
- * No main(), no scanf here - the trusted harness calls your functions.
- * Personal constants: TICKET_START, TICKET_STEP, FEE_BASE, FEE_HA. */
+#define TICKET_START 230
+#define TICKET_STEP 12
+#define FEE_BASE 1200.0
+#define FEE_HA 450.0
 
-double plot_area(double length, double width)
+double plot_area(double length_m, double width_m)
 {
-    return 0.0; /* TODO */
+    if (length_m < 0.0 || width_m < 0.0) {
+        return 0.0;
+    }
+    return (length_m * width_m) / 10000.0; /* area in hectares */
 }
 
-double tank_volume(double radius, double height)
+double tank_volume(double radius_m, double height_m)
 {
-    return 0.0; /* TODO: KIOTO_PI * r * r * h, then x 1000 for litres */
+    const double PI = 3.14159265358979323846;
+    if (radius_m < 0.0 || height_m < 0.0) {
+        return 0.0;
+    }
+    return PI * radius_m * radius_m * height_m * 1000.0; /* m^3 to litres */
 }
 
-double average3(double first, double second, double third)
+double average3(double a, double b, double c)
 {
-    return 0.0; /* TODO */
+    return (a + b + c) / 3.0;
 }
 
 int clamp_pct(int value)
 {
-    return 0; /* TODO */
+    if ('clamp_pct'(int value) < 0.0) {
+        return 0.0;
+    }
+    if (pct > 100.0) {
+        return 100.0;
+    }
+    return pct;
 }
 
 long factorial(int n)
 {
-    return 0; /* TODO: recursion required */
+    if (n < 0) {
+        return -1;
+    }
+    if (n == 0 || n == 1) {
+        return 1;
+    }
+    return (long)n * factorial(n - 1);
 }
 
 int next_ticket(void)
 {
-    return 0; /* TODO: a static local keeps its value between calls */
+    static int current = TICKET_START;
+    int issued = current;
+    current += TICKET_STEP;
+    return issued;
 }
 
 double season_fee(double hectares)
 {
-    return 0.0; /* TODO */
+    if (hectares <= 0.0) {
+        return FEE_BASE;
+    }
+    return FEE_BASE + (hectares * FEE_HA);
 }
 
-void print_stars(int count)
+void print_stars(int n)
 {
-    /* TODO */
+    for (int i = 0; i < n; i++) {
+        putchar('*');
+    }
+    putchar('\n');
 }
