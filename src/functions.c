@@ -1,7 +1,7 @@
 /*
  * Lab 03 - Week 9: Functions, scope and recursion
  * Name: NJOROGE GORGINA WANJIRU
- * Reg: ENB211-0009\2025
+ * Reg: ENB211-0009/2025
  */
 #include <stdio.h>
 #include "../include/functions.h"
