@@ -5,6 +5,7 @@
  */
 #include <stdio.h>
 
+/* My personal thresholds */
 #define T_DRY 17
 #define T_LOW 29
 #define T_ADEQ 49
@@ -14,7 +15,7 @@ int main(void)
 {
     double moisture, temp;
 
-    /* Read moisture then temperature, validate before anything is printed */
+    /* Validate first: out of range prints only the error */
     if (scanf("%lf", &moisture) != 1 || scanf("%lf", &temp) != 1 ||
         moisture < 0 || moisture > 100 || temp < -50 || temp > 60)
     {
@@ -33,8 +34,9 @@ int main(void)
         printf("Class: Wet\n");
     }
 
-    /* Compound condition: soil below adequate AND warm enough */
-    if (moisture < T_ADEQ && temp >= TEMP_MIN) {
+    /* Compound condition: dry soil always needs water;
+       low soil needs water only when it is warm enough */
+    if (moisture < T_DRY || (moisture < T_LOW && temp >= TEMP_MIN)) {
         printf("Irrigate: Yes\n");
     } else {
         printf("Irrigate: No\n");
