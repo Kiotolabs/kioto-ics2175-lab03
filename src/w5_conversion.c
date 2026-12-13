@@ -1,18 +1,35 @@
+
 /*
  * Lab 03 - Week 5: Variables, constants and conversion
- * Name: <YOUR FULL NAME>
- * Reg: <YOUR REGISTRATION NUMBER>
+ * Name: Mariana Akoth Juma
+ * Reg: ENB211-0044/2025
  */
+
 #include <stdio.h>
 
-/* TODO 1: declare PLOT_HA (your personal value, see MY_TASKS.md) as a constant.
- * TODO 2: read rainfall in mm (double); validate the scanf result.
- * TODO 3: print three lines, each with 2 decimals:
- *         Volume_m3: <mm * PLOT_HA * 10>
- *         Litres:    <volume_m3 * 1000>
- *         Inches:    <mm / 25.4>
- * On bad input print "Error: invalid input" and stop. */
+#define PLOT_HA 6.1
+
 int main(void)
 {
+    double rainfall;
+    double volume_m3;
+    double litres;
+    double inches;
+
+    printf("Enter rainfall in mm: ");
+
+    if (scanf("%lf", &rainfall) != 1 || rainfall < 0) {
+        printf("Error: invalid input\n");
+        return 1;
+    }
+
+    volume_m3 = rainfall * PLOT_HA * 10;
+    litres = volume_m3 * 1000;
+    inches = rainfall / 25.4;
+
+    printf("Volume_m3: %.2f\n", volume_m3);
+    printf("Litres: %.2f\n", litres);
+    printf("Inches: %.2f\n", inches);
+
     return 0;
 }
