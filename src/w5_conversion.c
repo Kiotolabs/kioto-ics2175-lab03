@@ -6,9 +6,10 @@
 #include <stdio.h>
 
 #define PLOT_HA 4.3
-
+// this program demonstrates the use of functions in C.
 int main(void)
 {
+    // displays messages and processes user input.
     float rainfall_mm;
     float volume_m3, litres, inches;
 
