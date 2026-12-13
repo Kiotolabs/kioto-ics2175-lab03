@@ -4,9 +4,10 @@
  * Reg: ENB211-0009/2025
  */
 #include <stdio.h>
-
+// displays menu of available operations for the user.
 int main(void)
 {
+    // uses selection statements to execute the operation chosen by the user.
     char choice;
     double value, result;
 
