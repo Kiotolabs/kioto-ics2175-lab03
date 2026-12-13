@@ -8,9 +8,10 @@
 #define SENTINEL -6
 #define CAP_MM 200
 #define WET_MM 10
-
+// processes rainfall measurements recorded in millimeters.
 int main(void)
 {
+    //calculates and displays the rainfall results.
     double rainfall;
     double total = 0.0, average = 0.0, maximum = 0.0;
 
@@ -53,7 +54,7 @@ int main(void)
     printf("total: %.2f\n", total);
     printf("average: %.2f\n", average);
     printf("max: %.2f\n", maximum);
-    printf("wet days: %d\n", wet_days);
+    printf("wet_days: %d\n", wet_days);
 
     return 0;
 }
