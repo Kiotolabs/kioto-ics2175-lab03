@@ -9,9 +9,10 @@
 #define FERT_PRICE 1600
 #define LABOUR_RATE 43.0
 #define PACK_KG 9
-
+// demonstrates the use of arithmetic expressions in C.
 int main(void)
 {
+    // Performs calculations using variables and mathematical operators.
     int seeds_kg;
     int fert_bags;
     double labour_hours;
