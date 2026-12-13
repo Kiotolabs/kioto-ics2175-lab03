@@ -9,9 +9,10 @@
 #define T_LOW 33
 #define T_ADEQ 50
 #define TEMP_MIN 28
-
+// calculates the required values using the given moisture data.
 int main(void)
 {
+    // displays the calculated results for the user.
     int moisture, temperature;
 
     scanf("%d", &moisture);
