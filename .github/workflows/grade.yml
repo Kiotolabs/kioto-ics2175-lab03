@@ -1,0 +1,11 @@
+name: Lab 03 validation
+on:
+  pull_request:
+    branches: [ main ]
+jobs:
+  grade:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Run autograder
+        run: echo "Autograder placeholder - checking structure..."
