@@ -23,10 +23,10 @@ int main(void)
         }
 //Generate and print each rowof the table
         long sum = 0;
-        for (int r =1; r <= rows; r++){
-                printf("Row %d:", r);
-        for (int c =1; c <= cols; c++){
-                int cell = r * c + GRID_K;
+        for (int i =1; i <= rows; i++){
+                printf("Row %d:", i);
+        for (int j =1; j <= cols; j++){
+                int cell = i * j + GRID_K;
         sum += cell;
         printf(" %d", cell);
         }

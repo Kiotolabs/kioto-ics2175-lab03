@@ -20,12 +20,13 @@ int main(void)
 {
     int seeds_kg, fert_bags;
     double labour_hours;
-
+// Read and validate non-negative seed, fertiliser, and labour inputs
     if(scanf("%d %d %lf", &seeds_kg, &fert_bags, &labour_hours) !=3 ||
        seeds_kg < 0 || fert_bags < 0 || labour_hours < 0.0){
             printf("Error: invalid input\n");
     return 1;
        }
+       //Compute individual item costs, compound subtotal, VAT, total, and pack counts
        double seed_cost = seeds_kg * (double)SEED_PRICE;
        double fert_cost = fert_bags * (double)FERT_PRICE;
        double labour_cost = labour_hours * (double)LABOUR_RATE;

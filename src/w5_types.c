@@ -19,6 +19,7 @@
  *   Next:         the character after crop_code */
 int main(void)
 {
+    //Declare variables across integer and floating types
     int total_kg, bag_count;
     char crop_code;
 
@@ -32,7 +33,7 @@ int main(void)
         double avg_real = (double)total_kg / bag_count;
         int remainder = total_kg % bag_count;
         int bags_needed = (total_kg == 0) ? 0 : (total_kg + BAG_KG - 1) / BAG_KG;
-
+//print the values
         printf("Average_int: %d\n", avg_int);
         printf("Average_real: %.2f\n", avg_real);
         printf("Remainder: %d\n", remainder);

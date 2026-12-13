@@ -17,17 +17,19 @@
 int main(void)
 {
     double mm;
+    //Validate rainfall input before calculating conversions
     if (scanf("%lf", &mm) !=1|| mm < 0.0){
             printf("Error: invalid input\n");
     return 1;
     }
     double volume_m3 = mm * PLOT_HA * 10.0;
+    //Convert rainfall to cubic metres,litres and inches
     double litres = volume_m3 *1000;
     double inches = mm /25.4;
 
     printf("Volume_m3: %.2f\n", volume_m3);
     printf("Litres: %.2f\n", litres);
-    printf("Inches: %2f\n", inches);
+    printf("Inches: %.2f\n", inches);
 
     return 0;
 }
