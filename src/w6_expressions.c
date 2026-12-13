@@ -16,12 +16,10 @@ int main()
     int fert_bags;
     double labour_hours;
 
-    // Read inputs
     if (scanf("%d %d %lf", &seeds_kg, &fert_bags, &labour_hours) != 3) {
-        return 1; // Optional: safe exit if input fails
+        return 1;
     }
 
-    // Calculate individual costs
     double seed_cost = seeds_kg * SEED_PRICE;
     double fert_cost = fert_bags * FERT_PRICE;
     double labour_cost = labour_hours * LABOUR_RATE;
