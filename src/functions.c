@@ -1,51 +1,88 @@
 /*
  * Lab 03 - Week 9: Functions, scope and recursion
- * Name: <YOUR FULL NAME>
- * Reg: <YOUR REGISTRATION NUMBER>
+ * Name: Festus Maina
+ * Reg: ENB211-0003/2025
  */
+
 #include <stdio.h>
 #include "functions.h"
 
-/* Implement every function declared in include/functions.h.
- * No main(), no scanf here - the trusted harness calls your functions.
- * Personal constants: TICKET_START, TICKET_STEP, FEE_BASE, FEE_HA. */
+#define TICKET_START 410
+#define TICKET_STEP 7
+#define FEE_BASE 700
+#define FEE_HA 250
 
 double plot_area(double length, double width)
 {
-    return 0.0; /* TODO */
+    return length * width;
 }
 
 double tank_volume(double radius, double height)
 {
-    return 0.0; /* TODO: KIOTO_PI * r * r * h, then x 1000 for litres */
+    double volume_cubic_metres =
+        KIOTO_PI * radius * radius * height;
+
+    return volume_cubic_metres * 1000.0;
 }
 
 double average3(double first, double second, double third)
 {
-    return 0.0; /* TODO */
+    return (first + second + third) / 3.0;
 }
 
 int clamp_pct(int value)
 {
-    return 0; /* TODO */
+    if (value < 0)
+    {
+        return 0;
+    }
+
+    if (value > 100)
+    {
+        return 100;
+    }
+
+    return value;
 }
 
-long factorial(int n)
+long factorial(int number)
 {
-    return 0; /* TODO: recursion required */
+    if (number < 0)
+    {
+        return -1;
+    }
+
+    /* These base cases stop the recursive factorial calls. */
+    if (number == 0 || number == 1)
+    {
+        return 1;
+    }
+
+    return (long)number * factorial(number - 1);
 }
 
 int next_ticket(void)
 {
-    return 0; /* TODO: a static local keeps its value between calls */
+    /* Static storage preserves the ticket number between calls. */
+    static int ticket_number = TICKET_START;
+
+    int current_ticket = ticket_number;
+    ticket_number += TICKET_STEP;
+
+    return current_ticket;
 }
 
 double season_fee(double hectares)
 {
-    return 0.0; /* TODO */
+    return FEE_BASE + FEE_HA * hectares;
 }
 
 void print_stars(int count)
 {
-    /* TODO */
+    for (int star_number = 0; star_number < count; star_number++)
+    {
+        printf("*");
+    }
+
+    printf("\n");
 }
