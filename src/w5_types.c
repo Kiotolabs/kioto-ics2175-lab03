@@ -6,9 +6,10 @@
 #include <stdio.h>
 
 #define BAG_KG 40
-
+// demonstrates the different data types used in C programming.
 int main(void)
 {
+    // declares variables and displays their stored values.
 
     int total_kg;
     int bag_count;
