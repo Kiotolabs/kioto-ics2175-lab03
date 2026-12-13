@@ -7,7 +7,7 @@
 **Programming Language:** C  
 **Laboratory:** ICS 2175 – Lab 03  
 **Fork URL:** https://github.com/margiee-2o6/kioto-ics2175-lab03  
-**Pull Request URL:** To be added after creating the pull request.
+**Pull Request URL:** https://github.com/Kiotolabs/kioto-ics2175-lab03/pull/31
 
 ## 1. OBJECTIVE
 
@@ -68,7 +68,7 @@ I addressed this by tracing function calls step by step and identifying the base
 
 Another challenge was working with the Ubuntu terminal, compiling programs and managing the project using Git and GitHub. Since I was still becoming familiar with these tools, remembering commands and understanding error messages required practice.
 
-I overcame this by following instructions step by step, checking terminal outputs and running the provided grading script to identify errors and verify my work.
+I overcame this by following instructions step by step, checking terminal outputs and running the provided grading script to identify errors and verify my work. I also learned the importance of making meaningful Git commits to track changes and meet the submission requirements.
 
 ## 4. TRACING QUESTIONS AND HOW THE ANSWERS WERE OBTAINED
 
@@ -86,7 +86,7 @@ After completing the programming exercises, I used the provided grading script t
 
 The testing process covered all the exercises from Weeks 5 to 9, including variables and conversions, data types, operators, decision-making statements, loops, nested loops and functions. The tracing answers were also checked.
 
-The public grading results were as follows:
+The final public grading results were as follows:
 
 | Section | Marks Obtained |
 |---|---:|
@@ -100,10 +100,10 @@ The public grading results were as follows:
 | Week 9 – Functions, scope and recursion | 18/18 |
 | Tracing and dry-run questions | 10/10 |
 | Code quality | 6/6 |
-| Submission process and identity | 6/8 |
-| **Total** | **98/100** |
+| Submission process and identity | 8/8 |
+| **Total** | **100/100** |
 
-The results showed that all the programming exercises and tracing questions passed the available public tests. The remaining marks were related to the requirement of making at least three meaningful Git commits.
+The final results showed that all the programming exercises and tracing questions passed the available public tests. I also fulfilled the submission requirements, including making three meaningful Git commits and providing the required student identity information.
 
 It is important to note that the public grading script does not cover all the additional hidden test cases that may be used by the lecturer.
 
