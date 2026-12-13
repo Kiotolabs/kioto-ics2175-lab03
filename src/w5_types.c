@@ -25,8 +25,8 @@ int main(void)
     }
 
     printf("average_int: %d\n", total_kg / bag_count);
-    printf("average_real: %2f\n",(double)total_kg / bag_count);
-    printf("remeinder: %d\n", total_kg % bag_count);
+    printf("average_real: %.2f\n",(double)total_kg / bag_count);
+    printf("remainder: %d\n", total_kg % bag_count);
     printf("bags_needed: %d\n", (total_kg + BAG_KG - 1) / BAG_KG);
     printf("ascii: %d\n", (int)crop_code);
     printf("next: %c\n", crop_code + 1);
