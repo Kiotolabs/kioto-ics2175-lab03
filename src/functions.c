@@ -71,4 +71,4 @@ void print_stars(int count)
         printf("*");
     }
     printf("\n");
-}
+} 
