@@ -1,19 +1,66 @@
+
 /*
  * Lab 03 - Week 7: Selection with if / else-if
- * Name: <YOUR FULL NAME>
- * Reg: <YOUR REGISTRATION NUMBER>
+ * Name: JOSHUA MWANGI
+ * Reg: ENB211-0036/2024
  */
+
 #include <stdio.h>
 
-/* Input (one per line): moisture percent (int), temperature in C (int).
- * Outside 0..100 print "Error: out of range" and nothing else.
- * Otherwise print
- *   Class:    Dry      if moisture <  T_DRY
- *             Low      if moisture <  T_LOW
- *             Adequate if moisture <  T_ADEQ
- *             Wet      otherwise
- *   Irrigate: Yes if Dry, or Low AND temperature >= TEMP_MIN; otherwise No */
+#define T_DRY 23
+#define T_LOW 36
+#define T_ADEQ 54
+#define TEMP_MIN 29
+
 int main(void)
 {
+    int moisture, temperature;
+    const char *soil_class;
+    const char *irrigate;
+
+    /* Read moisture percentage and temperature */
+    scanf("%d", &moisture);
+    scanf("%d", &temperature);
+
+    /* Validate moisture percentage */
+    if (moisture < 0 || moisture > 100)
+    {
+        printf("Error: out of range\n");
+        return 0;
+    }
+
+    /* Classify soil moisture */
+    if (moisture < T_DRY)
+    {
+        soil_class = "Dry";
+    }
+    else if (moisture < T_LOW)
+    {
+        soil_class = "Low";
+    }
+    else if (moisture < T_ADEQ)
+    {
+        soil_class = "Adequate";
+    }
+    else
+    {
+        soil_class = "Wet";
+    }
+
+    /* Determine whether irrigation is required */
+    if (moisture < T_DRY ||
+        (moisture < T_LOW && temperature >= TEMP_MIN))
+    {
+        irrigate = "Yes";
+    }
+    else
+    {
+        irrigate = "No";
+    }
+
+    /* Display results */
+    printf("Class: %s\n", soil_class);
+    printf("Irrigate: %s\n", irrigate);
+
     return 0;
 }
