@@ -7,7 +7,6 @@ Week 5: Data Types
 #include <stdio.h>
 
 #define BAG_KG 25
-
 int main(void)
 {
     int total_kg;
