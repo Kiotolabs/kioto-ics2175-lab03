@@ -4,7 +4,7 @@
 **Registration:** ENB211-0058/2025  
 **GitHub:** otieno-fred  
 **Fork URL:** https://github.com/otieno-fred/kioto-ics2175-lab03  
-**Pull request URL:** Pending creation
+**Pull request URL:** https://github.com/Kiotolabs/kioto-ics2175-lab03/pull/46
 
 ## 1. Objective
 
