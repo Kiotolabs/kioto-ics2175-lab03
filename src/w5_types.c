@@ -21,7 +21,7 @@ int main(void)
     int total_kg;
     int bag_count;
     char crop_code;
-    if (scanf("%d %d %c", &total_kg, &bag_count, &crop_code) != 3 || total_kg , 0 || bag_count <= 0){
+    if (scanf("%d %d %c", &total_kg, &bag_count, &crop_code) != 3 || total_kg < 0 || bag_count <= 0){
         printf("Error: invalid input\n");
         return 0;
     }
