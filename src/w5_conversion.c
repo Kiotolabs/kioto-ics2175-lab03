@@ -1,7 +1,7 @@
 /*
  * Lab 03 - Week 5: Variables, constants and conversion
- * Name: <YOUR FULL NAME>
- * Reg: <YOUR REGISTRATION NUMBER>
+ * Name: <MALUMBE STANLEY AKOOLO>
+ * Reg: <ENB211-0148/2025>
  */
 #include <stdio.h>
 
