@@ -1,9 +1,10 @@
 /*
  * Lab 03 - Week 8: Nested loops
- * Name: <YOUR FULL NAME>
- * Reg: <YOUR REGISTRATION NUMBER>
+ * Name: <JOAN NYOKSBI MURUNGI>
+ * Reg: <ENB211-0014/2025>
  */
 #include <stdio.h>
+#define GRID_K 5
 
 /* Input (one per line): rows, cols. Both must be 1..9, else print
  *   Error: invalid size
@@ -12,5 +13,28 @@
  * then a final line   Sum: <total of every cell> */
 int main(void)
 {
+    int rows, cols;
+
+    if(scanf("%d", &rows) !=1 || scanf("%d",&cols) !=1){
+        printf("Error: invalid size\n");
+        return 0;
+    }
+    if(rows < 1 || rows > 9 || cols < 1 || cols > 9){
+        printf("Error: invalid size\n");
+        return 0;
+    }
+    long sum = 0;
+
+    for (int r = 1; r<= rows; r++){
+        printf("Row %d:" , r);
+        for(int c = 1 ; c <= cols; c++){
+            int cell = r * c + GRID_K;
+            printf("%d" , cell);
+            sum += cell;
+        }
+        printf("\n");
+    }
+    printf("Sum: %ld\n", sum);
+
     return 0;
 }

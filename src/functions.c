@@ -1,10 +1,15 @@
 /*
  * Lab 03 - Week 9: Functions, scope and recursion
- * Name: <YOUR FULL NAME>
- * Reg: <YOUR REGISTRATION NUMBER>
+ * Name: <JOAN NYOKABI MURUNGI>
+ * Reg: <ENB211-0014/2025>
  */
 #include <stdio.h>
-#include "functions.h"
+
+#define KIOTO_PI 3.14159
+#define TICKET_START 210
+#define TICKET_STEP 10
+#define FEE_BASE 600
+#define FEE_HA 150
 
 /* Implement every function declared in include/functions.h.
  * No main(), no scanf here - the trusted harness calls your functions.
@@ -12,40 +17,78 @@
 
 double plot_area(double length, double width)
 {
-    return 0.0; /* TODO */
+    if (length < 0.0 || width < 0.0){
+        return 0.0;
+    }
+    return length * width;
 }
 
 double tank_volume(double radius, double height)
 {
-    return 0.0; /* TODO: KIOTO_PI * r * r * h, then x 1000 for litres */
+    if(radius < 0.0 || height < 0.0){
+        return 0.0;
+    }
+    return KIOTO_PI * radius * radius * height * 1000.0;
+
 }
 
 double average3(double first, double second, double third)
 {
-    return 0.0; /* TODO */
+    return (first + second + third) / 3.0;
 }
 
 int clamp_pct(int value)
 {
-    return 0; /* TODO */
+    if(value < 0){
+    return 0;
+    }
+    if (value > 100){
+        return 100;
+    }
+    return value;
 }
 
 long factorial(int n)
 {
-    return 0; /* TODO: recursion required */
+    if (n <= 1){
+        return 1L;
+    }
+    return (long)n *factorial(n - 1);
 }
 
 int next_ticket(void)
 {
-    return 0; /* TODO: a static local keeps its value between calls */
+    static int initialized = 0;
+    static int current_ticket = 0;
+
+    if (!initialized){
+        current_ticket = TICKET_START;
+        initialized = 1;
+    }else {
+        current_ticket += TICKET_STEP;
+    }
+    return current_ticket;
+
+
 }
 
 double season_fee(double hectares)
 {
-    return 0.0; /* TODO */
+    if(hectares < 0.0){
+        return FEE_BASE;
+    }
+    return FEE_BASE + (FEE_HA * hectares);
 }
 
 void print_stars(int count)
 {
-    /* TODO */
+    if(count <= 0){
+        printf("\n");
+        return;
+    }
+    for(int i = 0; i < count; i++){
+        putchar('*');
+    }
+    putchar('\n');
+
 }
