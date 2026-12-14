@@ -1,29 +1,26 @@
+/*
+- Lab 03 - Week 9: Functions, scope and recursion
+- Name: Victor Koome Mutwiri
+- Reg: ENB/211/0042/25
+ */
 #include <stdio.h>
+#include "functions.h"
 
-#ifndef KIOTO_PI
-#define KIOTO_PI 3.14159265358979323846
-#endif
+/* Implement every function declared in include/functions.h.
+- No main(), no scanf here - the trusted harness calls your functions.
+- Personal constants: TICKET_START, TICKET_STEP, FEE_BASE, FEE_HA. */
 
-#ifndef TICKET_START
-#define TICKET_START 450
-#endif
+const int TICKET_START = 450;
+const int TICKET_STEP = 8;
+const double FEE_BASE = 1400.0;
+const double FEE_HA = 450.0;
 
-#ifndef TICKET_STEP
-#define TICKET_STEP 8
-#endif
-
-#ifndef FEE_BASE
-#define FEE_BASE 1400.0
-#endif
-
-#ifndef FEE_HA
-#define FEE_HA 450.0
-#endif
 
 double plot_area(double length, double width)
 {
     return length * width;
 }
+
 
 double tank_volume(double radius, double height)
 {
@@ -48,6 +45,9 @@ int clamp_pct(int value)
 
 long factorial(int n)
 {
+    if (n < 0) {
+        return -1L;
+    }
     if (n <= 1) {
         return 1L;
     }
