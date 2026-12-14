@@ -4,7 +4,7 @@
 
 **Fork URL:** https://github.com/jumajakes01-lgtm/kioto-ics2175-lab03
 
-**Pull request URL:** Pending creation.
+**Pull request URL:** https://github.com/Kiotolabs/kioto-ics2175-lab03/pull/47
 
 ## 1. Objective
 
