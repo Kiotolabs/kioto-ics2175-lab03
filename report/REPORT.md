@@ -1,7 +1,7 @@
 # ICS 2175 Lab 03 report
 **Name / Reg / GitHub:** Hagreaves Odhiambo / ENB/211/0061/25 / hagreaves-odhiambo
-**Fork URL:** https://github.com
-**Pull request URL:** https://github.com
+**Fork URL:** https://github.com/hagreaves-odhiambo/kioto-ics2175-lab03
+**Pull request URL:** https://github.com/Kiotolabs/kioto-ics2175-lab03/pull/65
 
 ## 1. Objective
 The objective of this lab was to consolidate core C programming concepts from Weeks 5 through 9—covering variables, data types, explicit casting, operator precedence, `if / else-if` and `switch` selection structures, sentinel-controlled and nested loops, modular functions, recursion, and `static` local variables—by implementing eight agricultural-themed C programs, answering five code-tracing questions, and following a structured Git branch and Pull Request workflow.
