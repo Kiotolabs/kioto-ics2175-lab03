@@ -1,7 +1,7 @@
 /*
  * Lab 03 - Week 5: Data types, casting and validation
  * Name: HAGREAVES ODHIAMBO
- * Reg: ENB211-0061/2025
+ * Reg: ENB/211/0061/2025
  */
 #include <stdio.h>
 const int BAG_KG = 55;
