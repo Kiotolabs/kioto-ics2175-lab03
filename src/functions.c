@@ -1,51 +1,79 @@
 /*
  * Lab 03 - Week 9: Functions, scope and recursion
- * Name: <YOUR FULL NAME>
- * Reg: <YOUR REGISTRATION NUMBER>
+ * Name: Patrick Nthanga Mutiso
+ * Reg: ENB211-0026/2025
  */
 #include <stdio.h>
 #include "functions.h"
 
-/* Implement every function declared in include/functions.h.
- * No main(), no scanf here - the trusted harness calls your functions.
- * Personal constants: TICKET_START, TICKET_STEP, FEE_BASE, FEE_HA. */
+#define TICKET_START 310
+#define TICKET_STEP 6
+#define FEE_BASE 1100
+#define FEE_HA 150
 
 double plot_area(double length, double width)
 {
-    return 0.0; /* TODO */
+    return length * width;
 }
 
 double tank_volume(double radius, double height)
 {
-    return 0.0; /* TODO: KIOTO_PI * r * r * h, then x 1000 for litres */
+    return KIOTO_PI * radius * radius * height * 1000;
 }
 
 double average3(double first, double second, double third)
 {
-    return 0.0; /* TODO */
+    return (first + second + third) / 3.0;
 }
 
 int clamp_pct(int value)
 {
-    return 0; /* TODO */
+    if (value < 0) {
+        return 0;
+    }
+
+    if (value > 100) {
+        return 100;
+    }
+
+    return value;
 }
 
 long factorial(int n)
 {
-    return 0; /* TODO: recursion required */
+    /* Negative integers do not have a defined factorial here. */
+    if (n < 0) {
+        return -1;
+    }
+
+    if (n == 0 || n == 1) {
+        return 1;
+    }
+
+    return n * factorial(n - 1);
 }
 
 int next_ticket(void)
 {
-    return 0; /* TODO: a static local keeps its value between calls */
+    /* Static storage preserves the ticket number between function calls. */
+    static int ticket = TICKET_START;
+    int current = ticket;
+
+    ticket += TICKET_STEP;
+
+    return current;
 }
 
 double season_fee(double hectares)
 {
-    return 0.0; /* TODO */
+    return FEE_BASE + FEE_HA * hectares;
 }
 
 void print_stars(int count)
 {
-    /* TODO */
+    for (int i = 0; i < count; i++) {
+        putchar('*');
+    }
+
+    putchar('\n');
 }
