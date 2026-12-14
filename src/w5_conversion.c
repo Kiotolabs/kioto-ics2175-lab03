@@ -1,7 +1,7 @@
 /*
  * Lab 03 - Week 5: Variables, constants and conversion
  * Name: HAGREAVES ODHIAMBO
- * Reg: ENB/211/0061/2025
+ * Reg: ENB/211/0061/25
  */
 #include <stdio.h>
 const double PLOT_HA = 3.3;
