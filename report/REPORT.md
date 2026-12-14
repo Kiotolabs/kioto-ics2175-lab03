@@ -1,10 +1,10 @@
 # ICS 2175 Lab 03 Report
 
 **Name:** Brian Otieno  
-**Registration Number:** ENB211-0049/2025  
+**Registration Number:** ENB211-0049/2020
 **GitHub:** oriyo464  
 **Fork URL:** https://github.com/oriyo464/kioto-ics2175-lab03  
-**Pull Request URL:**  https://github.com/Kiotolabs/kioto-ics2175-lab03/pull/41
+**Pull Request URL:**  https://github.com/Kiotolabs/kioto-ics2175-lab03/pull/43
 
 ## 1. Objective
 
