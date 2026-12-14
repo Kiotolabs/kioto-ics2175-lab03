@@ -5,7 +5,7 @@
 **Registration Number:** ENB211-0027/2025  
 **GitHub Username:** mwendwamakete-source  
 **Fork URL:** https://github.com/mwendwamakete-source/kioto-ics2175-lab03  
-**Pull Request URL:** Pending creation.
+**Pull Request URL:** https://github.com/Kiotolabs/kioto-ics2175-lab03/pull/48
 
 ---
 
@@ -164,12 +164,29 @@ Setting up Ubuntu through WSL was also an important learning experience. I learn
 
 One of the most useful lessons was learning to compile programs with warning options. This helped me identify possible errors and improve my code before running the programs.
 
-I also gained more experience using Git and GitHub for managing project files and preparing programming work for submission.
+I also gained more experience using Git and GitHub for managing project files, creating commits and submitting my programming work through a pull request.
+
+The official public grader awarded my completed work **100 out of 100 marks**. This gave me confidence that I had successfully completed all the visible programming, tracing, identity and code quality checks. I also understand that the lecturer's trusted grading may include additional hidden tests.
 
 If I were to undertake this laboratory again, I would test each program immediately after writing it, pay more attention to indentation and comments, and check my calculations carefully before compiling.
 
 Overall, the laboratory strengthened my programming skills, improved my problem-solving ability and increased my confidence in using C to solve practical problems.
 
+## 6. SUBMISSION DETAILS
+
+**GitHub Repository:**  
+https://github.com/mwendwamakete-source/kioto-ics2175-lab03
+
+**Pull Request:**  
+https://github.com/Kiotolabs/kioto-ics2175-lab03/pull/48
+
+**Public Grader Result:** 100/100
+
+**Submitted by:**  
+BRIYAN MWENDWA MAKETE  
+**Registration Number:** ENB211-0027/2025  
+**GitHub Username:** mwendwamakete-source
+
 ---
 
-**END OF REPORT** 
+**END OF REPORT**
