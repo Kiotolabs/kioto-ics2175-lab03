@@ -64,7 +64,7 @@ minus the 1). The multiples of 3 from 3 to 48 add up to 3 x (1 + 2 + ... + 16)
 ## 4. Links
 
 - Fork: https://github.com/elishamwaniki155-lab/kioto-ics2175-lab03
-- Pull request: [PASTE YOUR PULL REQUEST LINK HERE]
+- Pull request: [https://github.com/Kiotolabs/kioto-ics2175-lab03/pull/58]
 
 ## 5. Reflection
 
