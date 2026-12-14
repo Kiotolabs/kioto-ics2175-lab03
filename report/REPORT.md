@@ -13,12 +13,12 @@ The objective of this laboratory was to consolidate the C programming concepts c
 ## 2. Environment
 
 - Operating system: Windows with Ubuntu on WSL.
-- Editor: Visual Studio Code.
-- Compiler: GCC 15.2.0.
+- Code editor: Visual Studio Code.
+- Git client: GitHub Desktop and Git command line.
+- Compiler: GCC 15.2.0 (Ubuntu on WSL).
 - Programming language: C.
 - Standard used: C11.
-- Testing tools: GCC compiler and the supplied laboratory grader.
-- Repository: GitHub.
+- Testing: Supplied laboratory grader and GCC compiler.
 
 ## 3. Bugs and challenges encountered (Weeks 5–9)
 
