@@ -1,7 +1,7 @@
 /*
  * Lab 03 - Week 5: Variables, constants and conversion
- * Name: Markton Nyabuga
- * Reg: ENB211-0063/2025
+ * Name:Markton Nyabuga
+ * Reg:ENB211-0063/2025
  */
 #include <stdio.h>
 
