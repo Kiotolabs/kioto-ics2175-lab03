@@ -1,6 +1,6 @@
 /*
  * Lab 03 - Week 7: Selection with if / else-if
- * Name: Emanuel Otieno
+ * Name: Fred Emanuel Otieno
  * Reg: ENB211-0058/2025
  */
 #include <stdio.h>

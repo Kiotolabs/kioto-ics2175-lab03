@@ -1,6 +1,6 @@
 # ICS 2175 Lab 03 Report
 
-**Name:** Emanuel Otieno  
+**Name:** Fred Emanuel Otieno  
 **Registration:** ENB211-0058/2025  
 **GitHub:** otieno-fred  
 **Fork URL:** https://github.com/otieno-fred/kioto-ics2175-lab03  

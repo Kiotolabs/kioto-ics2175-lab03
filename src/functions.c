@@ -1,6 +1,6 @@
 /*
  * Lab 03 - Week 9: Functions, scope and recursion
- * Name: Emanuel Otieno
+ * Name: Fred Emanuel Otieno
  * Reg: ENB211-0058/2025
  */
 #include <stdio.h>
