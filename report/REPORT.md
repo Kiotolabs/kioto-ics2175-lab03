@@ -8,7 +8,7 @@
 - **GitHub Username:** abednego19
 - **Programme:** Agricultural and Biosystems Engineering
 - **Fork URL:** https://github.com/abednego19/kioto-ics2175-lab03
-- **Pull Request URL:** [Insert Lab 03 pull request URL]
+- **Pull Request URL:** https://github.com/Kiotolabs/kioto-ics2175-lab03/pull/36
 
 ## 1. Objective
 
