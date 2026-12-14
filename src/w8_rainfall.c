@@ -1,17 +1,60 @@
 /*
- * Lab 03 - Week 8: Sentinel-controlled loop
- * Name: <YOUR FULL NAME>
- * Reg: <YOUR REGISTRATION NUMBER>
+ * Name: Brian Otieno
+ * Reg: ENB211-0049/2025
+ * Week 8 - Rainfall Statistics
  */
 #include <stdio.h>
 
-/* Read daily rainfall values (double) until you read your personal SENTINEL.
- * A value is VALID when 0 <= value <= CAP_MM. Other values are skipped (not counted).
- * Ignore anything after the sentinel. Print:
- *   Days: valid count      Skipped: skipped count
- *   Total / Average / Max  (2 decimals; 0.00 when there are no valid days)
- *   Wet_days: valid days with value >= WET_MM */
 int main(void)
 {
+    const double SENTINEL = -8.0;
+    const double CAP_MM = 180.0;
+    const double WET_MM = 10.0;
+
+    double reading;
+    double total = 0.0;
+    double maximum = 0.0;
+    double average;
+    int days = 0;
+    int skipped = 0;
+    int wet_days = 0;
+
+    /* Continue reading rainfall measurements until input ends or the sentinel appears. */
+    while (scanf("%lf", &reading) == 1) {
+        if (reading == SENTINEL) {
+            break;
+        }
+
+        if (reading < 0.0 || reading > CAP_MM) {
+            skipped++;
+            continue;
+        }
+
+        /* Accumulate only valid rainfall readings. */
+        total += reading;
+        days++;
+
+        if (days == 1 || reading > maximum) {
+            maximum = reading;
+        }
+
+        if (reading >= WET_MM) {
+            wet_days++;
+        }
+    }
+
+    if (days > 0) {
+        average = total / days;
+    } else {
+        average = 0.0;
+    }
+
+    printf("Days: %d\n", days);
+    printf("Skipped: %d\n", skipped);
+    printf("Total: %.2f\n", total);
+    printf("Average: %.2f\n", average);
+    printf("Max: %.2f\n", maximum);
+    printf("Wet_days: %d\n", wet_days);
+
     return 0;
 }
