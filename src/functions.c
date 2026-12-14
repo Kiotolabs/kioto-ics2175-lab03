@@ -1,15 +1,24 @@
-/*
-- Lab 03 - Week 9: Functions, scope and recursion
-- Name: Victor Koome Mutwiri
-- Reg: ENB/211/0042/2025
- */
 #include <stdio.h>
-#include "../include/functions.h"
 
-const int TICKET_START = 450;
-const int TICKET_STEP = 8;
-const double FEE_BASE = 1400.0;
-const double FEE_HA = 450.0;
+#ifndef KIOTO_PI
+#define KIOTO_PI 3.14159265358979323846
+#endif
+
+#ifndef TICKET_START
+#define TICKET_START 450
+#endif
+
+#ifndef TICKET_STEP
+#define TICKET_STEP 8
+#endif
+
+#ifndef FEE_BASE
+#define FEE_BASE 1400.0
+#endif
+
+#ifndef FEE_HA
+#define FEE_HA 450.0
+#endif
 
 double plot_area(double length, double width)
 {
@@ -39,9 +48,6 @@ int clamp_pct(int value)
 
 long factorial(int n)
 {
-    if (n < 0) {
-        return -1L;
-    }
     if (n <= 1) {
         return 1L;
     }
