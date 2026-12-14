@@ -1,7 +1,7 @@
 /*
  * Lab 03 - Week 7: Menu with switch
- * Name: Markton Nyabuga
- * Reg: ENB211-0063/2025
+ * Name:Markton Nyabuga
+ * Reg:ENB211-0063/2025
  */
 #include <stdio.h>
 
