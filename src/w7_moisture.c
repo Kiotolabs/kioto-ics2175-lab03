@@ -1,7 +1,7 @@
 /*
  * Lab 03 - Week 7: Selection with if / else-if
  * Name: HAGREAVES ODHIAMBO
- * Reg: ENB/211/0061/2025
+ * Reg: ENB/211/0061/25
  */
 #include <stdio.h>
 const int T_DRY = 24;
