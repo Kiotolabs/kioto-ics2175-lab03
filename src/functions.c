@@ -1,7 +1,7 @@
 /*
  * Lab 03 - Week 9: Functions, scope and recursion
- * Name: <YOUR FULL NAME>
- * Reg: <YOUR REGISTRATION NUMBER>
+ * Name: Felistas wanjira
+ * Reg: ENB211-0008/2025
  */
 #include <stdio.h>
 #include "functions.h"
@@ -12,40 +12,53 @@
 
 double plot_area(double length, double width)
 {
-    return 0.0; /* TODO */
+    return length * width;
 }
 
 double tank_volume(double radius, double height)
 {
-    return 0.0; /* TODO: KIOTO_PI * r * r * h, then x 1000 for litres */
+    return KIOTO_PI * radius * radius * height * 1000.0;
 }
 
 double average3(double first, double second, double third)
 {
-    return 0.0; /* TODO */
+    return (first + second + third) / 3.0;
 }
 
 int clamp_pct(int value)
 {
-    return 0; /* TODO */
+    if (value < 0)
+        return 0;
+    if (value > 100)
+        return 100;
+    return value;
 }
 
 long factorial(int n)
 {
-    return 0; /* TODO: recursion required */
+    if (n < 0)
+        return -1;
+    if (n == 0)
+        return 1;
+    return n * factorial(n - 1);
 }
 
 int next_ticket(void)
 {
-    return 0; /* TODO: a static local keeps its value between calls */
+    static int current = 880;
+    int ticket = current;
+    current += 3;
+    return ticket;
 }
 
 double season_fee(double hectares)
 {
-    return 0.0; /* TODO */
+    return 1800.0 + 150.0 * hectares;
 }
 
 void print_stars(int count)
 {
-    /* TODO */
+    for (int i = 0; i < count; i++)
+        putchar('*');
+    putchar('\n');
 }
