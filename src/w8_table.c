@@ -1,6 +1,6 @@
 /*
  * Name: Brian Otieno
- * Reg: ENB211-0049/2025
+ * Reg: ENB211-0049/2020
  * Week 8 - Multiplication Table
  */
 #include <stdio.h>
