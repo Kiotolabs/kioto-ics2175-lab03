@@ -1,7 +1,7 @@
 /*
  * Lab 03 - Week 7: Menu with switch
- * Name: <YOUR FULL NAME>
- * Reg: <YOUR REGISTRATION NUMBER>
+ * Name: <Elisha Mwaniki>
+ * Reg: <ENB211-0024/2025>
  */
 #include <stdio.h>
 

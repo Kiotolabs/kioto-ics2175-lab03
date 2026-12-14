@@ -1,7 +1,7 @@
 /*
  * Lab 03 - Week 9: Functions, scope and recursion
- * Name: <YOUR FULL NAME>
- * Reg: <YOUR REGISTRATION NUMBER>
+ * Name: <Elisha Mwaniki>
+ * Reg: <ENB211-0024/2025>
  */
 #include <stdio.h>
 #include "functions.h"
