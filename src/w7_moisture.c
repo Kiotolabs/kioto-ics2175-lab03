@@ -1,19 +1,45 @@
 /*
  * Lab 03 - Week 7: Selection with if / else-if
- * Name: <YOUR FULL NAME>
- * Reg: <YOUR REGISTRATION NUMBER>
+ * Name: Abram Karuki
+ * Reg: ENB211-0012/20245
  */
 #include <stdio.h>
 
-/* Input (one per line): moisture percent (int), temperature in C (int).
- * Outside 0..100 print "Error: out of range" and nothing else.
- * Otherwise print
- *   Class:    Dry      if moisture <  T_DRY
- *             Low      if moisture <  T_LOW
- *             Adequate if moisture <  T_ADEQ
- *             Wet      otherwise
- *   Irrigate: Yes if Dry, or Low AND temperature >= TEMP_MIN; otherwise No */
+#define T_DRY 20
+#define T_LOW 36
+#define T_ADEQ 58
+#define TEMP_MIN 33
+
 int main(void)
 {
+    int moisture;
+    int temperature;
+
+    /* Read and validate moisture and temperature */
+    if (scanf("%d", &moisture) != 1 ||
+        scanf("%d", &temperature) != 1 ||
+        moisture < 0 || moisture > 100) {
+        printf("Error: out of range\n");
+        return 1;
+    }
+
+    /* Classify moisture level using personal thresholds */
+    if (moisture < T_DRY) {
+        printf("Class: Dry\n");
+    } else if (moisture < T_LOW) {
+        printf("Class: Low\n");
+    } else if (moisture < T_ADEQ) {
+        printf("Class: Adequate\n");
+    } else {
+        printf("Class: Wet\n");
+    }
+
+    /* Determine irrigation need using compound logical condition */
+    if (moisture < T_DRY || (moisture < T_LOW && temperature >= TEMP_MIN)) {
+        printf("Irrigate: Yes\n");
+    } else {
+        printf("Irrigate: No\n");
+    }
+
     return 0;
 }
