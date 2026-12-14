@@ -47,7 +47,6 @@ int main(void)
     if (days > 0) {
         average = total / days;
     }
-
     printf("Days: %d\n", days);
     printf("Skipped: %d\n", skipped);
     printf("Total: %.2f\n", total);
