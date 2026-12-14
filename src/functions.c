@@ -72,4 +72,5 @@ void print_stars(int count)
     for (int i = 0; i < count; i++) {
         putchar('*');
     }
+    putchar('\n');
 }
