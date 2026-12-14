@@ -1,7 +1,7 @@
 /*
  * Lab 03 - Week 8: Sentinel-controlled loop
  * Name: HAGREAVES ODHIAMBO
- * Reg: ENB/211/0061/2025
+ * Reg: ENB/211/0061/25
  */
 #include <stdio.h>
 const double SENTINEL = -7.0;
