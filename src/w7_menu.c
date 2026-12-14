@@ -1,7 +1,7 @@
 /*
  * Lab 03 - Week 7: Menu with switch
- * Name: <YOUR FULL NAME>
- * Reg: <YOUR REGISTRATION NUMBER>
+ * Name: HAGREAVES ODHIAMBO
+ * Reg: ENB/211/0061/25
  */
 #include <stdio.h>
 
@@ -13,5 +13,36 @@
  * Print "Result: <value, 2 decimals>". Any other letter: "Error: invalid choice". */
 int main(void)
 {
+    char choice;
+    double value;
+    double result;
+    if (scanf(" %c %lf", &choice, &value) != 2) {
+        printf("Error: invalid choice\n");
+        return 0;
+    }
+
+    switch (choice) {
+        case 'T':
+        case 't':
+            result = value * 9.0 / 5.0 + 32.0;
+            break;
+
+        case 'R':
+        case 'r':
+            result = value / 25.4;
+            break;
+
+        case 'Y':
+        case 'y':
+            result = value * 2.47105;
+            break;
+
+        default:
+            printf("Error: invalid choice\n");
+            return 0;
+    }
+
+    printf("Result: %.2f\n", result);
+
     return 0;
 }
