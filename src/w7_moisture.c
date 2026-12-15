@@ -1,18 +1,18 @@
 /*
- * Lab 03 - Week 7: Selection with if / else-if
- * Name: BENEDICT MBATI
- * Reg: ENB/211/0056/2025
+- Lab 03 - Week 7: Selection with if / else-if
+- Name: BENEDICT MBATI
+- Reg: ENB/211/0056/2025
  */
 #include <stdio.h>
 
 /* Input (one per line): moisture percent (int), temperature in C (int).
- * Outside 0..100 print "Error: out of range" and nothing else.
- * Otherwise print
- *   Class:    Dry      if moisture <  T_DRY
- *             Low      if moisture <  T_LOW
- *             Adequate if moisture <  T_ADEQ
- *             Wet      otherwise
- *   Irrigate: Yes if Dry, or Low AND temperature >= TEMP_MIN; otherwise No */
+- Outside 0..100 print "Error: out of range" and nothing else.
+- Otherwise print
+-   Class:    Dry      if moisture <  T_DRY
+-             Low      if moisture <  T_LOW
+-             Adequate if moisture <  T_ADEQ
+-             Wet      otherwise
+-   Irrigate: Yes if Dry, or Low AND temperature >= TEMP_MIN; otherwise No */
 
 int main(void) {
     /* Personal constants for w7_moisture */
