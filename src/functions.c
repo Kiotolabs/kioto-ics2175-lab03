@@ -1,51 +1,59 @@
 /*
- * Lab 03 - Week 9: Functions, scope and recursion
- * Name: <YOUR FULL NAME>
- * Reg: <YOUR REGISTRATION NUMBER>
+ * Lab 03 - Week 9: Functions, Scope and Recursion
+ * Name: Lewis Kiai Churu
+ * Reg: ENB211-0006/2025
  */
 #include <stdio.h>
 #include "functions.h"
 
-/* Implement every function declared in include/functions.h.
- * No main(), no scanf here - the trusted harness calls your functions.
- * Personal constants: TICKET_START, TICKET_STEP, FEE_BASE, FEE_HA. */
+#define TICKET_START 980
+#define TICKET_STEP 4
+#define FEE_BASE 1900
+#define FEE_HA 100
 
-double plot_area(double length, double width)
-{
-    return 0.0; /* TODO */
+/* Calculate the area of a rectangular plot. */
+double plot_area(double length, double width) {
+    return length * width;
 }
 
-double tank_volume(double radius, double height)
-{
-    return 0.0; /* TODO: KIOTO_PI * r * r * h, then x 1000 for litres */
+double tank_volume(double radius, double height) {
+    return KIOTO_PI * radius * radius * height * 1000.0;
 }
 
-double average3(double first, double second, double third)
-{
-    return 0.0; /* TODO */
+double average3(double first, double second, double third) {
+    return (first + second + third) / 3.0;
 }
 
-int clamp_pct(int value)
-{
-    return 0; /* TODO */
+int clamp_pct(int value) {
+    if (value < 0)
+        return 0;
+    if (value > 100)
+        return 100;
+    return value;
 }
 
-long factorial(int n)
-{
-    return 0; /* TODO: recursion required */
+/* Calculate factorial recursively, with negative input handling. */
+long factorial(int n) {
+    if (n < 0)
+        return -1;
+    if (n <= 1)
+        return 1;
+    return n * factorial(n - 1);
 }
 
-int next_ticket(void)
-{
-    return 0; /* TODO: a static local keeps its value between calls */
+int next_ticket(void) {
+    static int ticket = TICKET_START;
+    int current = ticket;
+    ticket += TICKET_STEP;
+    return current;
 }
 
-double season_fee(double hectares)
-{
-    return 0.0; /* TODO */
+double season_fee(double hectares) {
+    return FEE_BASE + FEE_HA * hectares;
 }
 
-void print_stars(int count)
-{
-    /* TODO */
+void print_stars(int count) {
+    for (int i = 0; i < count; i++)
+        putchar('*');
+    putchar('\n');
 }
