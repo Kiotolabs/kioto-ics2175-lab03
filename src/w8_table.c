@@ -17,6 +17,7 @@ int main(void) {
 
     int rows, cols;
 
+    /* Validate grid dimensions */
     if (scanf("%d %d", &rows, &cols) != 2 ||
         rows < 1 || rows > 9 || cols < 1 || cols > 9) {
         printf("Error: invalid size\n");
@@ -25,10 +26,11 @@ int main(void) {
 
     int sum = 0;
 
-    for (int r = 1; r <= rows; r++) {
-        printf("Row %d:", r);
-        for (int c = 1; c <= cols; c++) {
-            int cell = r * c + GRID_K;
+    /* Build each row and accumulate total cell sum */
+    for (int row = 1; row <= rows; row++) {
+        printf("Row %d:", row);
+        for (int col = 1; col <= cols; col++) {
+            int cell = row * col + GRID_K;
             printf(" %d", cell);
             sum += cell;
         }
