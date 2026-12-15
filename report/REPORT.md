@@ -5,6 +5,8 @@
 **Student Name:** Clinton Yugo  
 **Registration Number:** ENB211-0111/2025  
 **GitHub Username:** clintonyugo-ops  
+**Programme:** Agricultural and Biosystems Engineering  
+**Unit:** ICS 2175 – Introduction to Computer Programming  
 **Fork URL:** https://github.com/clintonyugo-ops/kioto-ics2175-lab03  
 **Pull Request URL:** https://github.com/Kiotolabs/kioto-ics2175-lab03/pull/49
 
@@ -21,9 +23,9 @@ The following tools were used during the laboratory:
 - **Operating System:** Windows 11
 - **Programming Language:** C
 - **Compiler:** GCC
-- **Compiler standard:** C11
-- **IDE:** Code::Blocks
-- **Terminal:** Ubuntu on Windows Subsystem for Linux (WSL)
+- **Compiler Standard:** C11
+- **Programming Environment:** Ubuntu on Windows Subsystem for Linux (WSL)
+- **Terminal:** Ubuntu terminal (WSL)
 - **Version Control:** Git
 - **Online Repository:** GitHub
 
@@ -35,9 +37,9 @@ These options helped identify errors and compiler warnings during development.
 
 ### 2.1 Program Testing and Validation
 
-I compiled and tested all eight C programming exercises. I used normal inputs, zero values, boundary values and invalid inputs to check how the programs responded.
+I compiled and checked all eight C programming exercises. I used normal inputs, zero values, boundary values and invalid inputs to check how the programs responded.
 
-The programs tested were:
+The programs were:
 
 1. `w5_conversion.c` – rainfall conversion.
 2. `w5_types.c` – data types, casting and validation.
@@ -48,7 +50,7 @@ The programs tested were:
 7. `w8_table.c` – nested loops and table generation.
 8. `functions.c` – functions, scope and recursion.
 
-The seven standalone programs produced the expected results in the manual test cases. The functions source file also compiled successfully using GCC. The public laboratory grader awarded full marks in all eight programming sections.
+The seven standalone programs produced the expected results in the manual test cases. The `functions.c` source file also compiled successfully using GCC. The public laboratory grader awarded full marks in all eight programming sections.
 
 **Public grader result: 98/100 marks.**
 
@@ -144,6 +146,6 @@ In future programming tasks, I would plan my solutions before writing code, add 
 
 ## 6. Conclusion
 
-The laboratory improved my understanding of C programming concepts from Weeks 5–9. I developed and tested all eight required programming exercises and used the public laboratory grader to validate my work.
+The laboratory improved my understanding of C programming concepts from Weeks 5–9. I developed and checked all eight required programming exercises and used the public laboratory grader to validate my work.
 
 The public grader awarded 98 out of 100 marks. This practical exercise improved my programming, debugging, testing and GitHub version-control skills.
