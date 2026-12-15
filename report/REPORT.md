@@ -148,4 +148,4 @@ In future programming tasks, I would plan my solutions before writing code, add 
 
 The laboratory improved my understanding of C programming concepts from Weeks 5–9. I developed and checked all eight required programming exercises and used the public laboratory grader to validate my work.
 
-The public grader awarded 98 out of 100 marks. This practical exercise improved my programming, debugging, testing and GitHub version-control skills.
+The public grader awarded  out of 100 marks. This practical exercise improved my programming, debugging, testing and GitHub version-control skills.
