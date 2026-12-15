@@ -4,6 +4,7 @@
 - Reg: ENB/211/0056/2025
  */
 #include <stdio.h>
+#include <ctype.h>
 
 /* Input (one per line): a menu letter (char), then a value (double).
 - Your three personal letters are in MY_TASKS.md. Upper AND lower case work.
@@ -11,7 +12,6 @@
 -   letter 3: hectares -> acres       (ha * 2.47105)
 - Print "Result: <value, 2 decimals>". Any other letter: "Error: invalid
 -   letter 2: millimetres -> inches   (mm / 25.4) choice". */
-#include <ctype.h>
 
 int main(void) {
     char choice;
@@ -23,19 +23,19 @@ int main(void) {
         return 1;
     }
 
-    /* Normalize to uppercase and match personal menu letters (V / M / W) */
+    /* Normalize to uppercase and match personal menu letters (Y / K / N) */
     switch (toupper((unsigned char)choice)) {
-        case 'V': /* Celsius -> Fahrenheit */
+        case 'Y': /* Celsius -> Fahrenheit */
             result = value * 9.0 / 5.0 + 32.0;
             printf("Result: %.2f\n", result);
             break;
 
-        case 'M': /* millimetres -> inches */
+        case 'K': /* millimetres -> inches */
             result = value / 25.4;
             printf("Result: %.2f\n", result);
             break;
 
-        case 'W': /* hectares -> acres */
+        case 'N': /* hectares -> acres */
             result = value * 2.47105;
             printf("Result: %.2f\n", result);
             break;
