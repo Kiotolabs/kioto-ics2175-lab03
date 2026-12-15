@@ -1,51 +1,80 @@
 /*
  * Lab 03 - Week 9: Functions, scope and recursion
- * Name: <YOUR FULL NAME>
- * Reg: <YOUR REGISTRATION NUMBER>
+ * Name: Michael Mutemi Mbuvi
+ * Reg: Enb211-0007/2019
  */
 #include <stdio.h>
 #include "functions.h"
 
-/* Implement every function declared in include/functions.h.
- * No main(), no scanf here - the trusted harness calls your functions.
- * Personal constants: TICKET_START, TICKET_STEP, FEE_BASE, FEE_HA. */
+/* Personal constants from MY_TASKS.md */
+const int TICKET_START = 140;
+const int TICKET_STEP = 6;
+const double FEE_BASE = 500.0;
+const double FEE_HA = 150.0;
 
+/* Compute rectangular plot area */
 double plot_area(double length, double width)
 {
-    return 0.0; /* TODO */
+    return length * width;
 }
 
+/* Compute cylindrical tank volume in litres (1 m3 = 1000 litres) */
 double tank_volume(double radius, double height)
 {
-    return 0.0; /* TODO: KIOTO_PI * r * r * h, then x 1000 for litres */
+    const double PI = 3.14159265;
+    return PI * radius * radius * height * 1000.0;
 }
 
+/* Compute the arithmetic mean of three values */
 double average3(double first, double second, double third)
 {
-    return 0.0; /* TODO */
+    return (first + second + third) / 3.0;
 }
 
+/* Clamp a percentage value into the range [0, 100] */
 int clamp_pct(int value)
 {
-    return 0; /* TODO */
+    if (value < 0) {
+        return 0;
+    }
+    if (value > 100) {
+        return 100;
+    }
+    return value;
 }
 
+/* Recursively compute n! and return -1 for negative inputs */
 long factorial(int n)
 {
-    return 0; /* TODO: recursion required */
+    if (n < 0) {
+        return -1;
+    }
+    if (n == 0 || n == 1) {
+        return 1;
+    }
+    return (long)n * factorial(n - 1);
 }
 
+/* Return sequential ticket numbers starting at TICKET_START, stepping by TICKET_STEP */
 int next_ticket(void)
 {
-    return 0; /* TODO: a static local keeps its value between calls */
+    static int current_ticket = 140;
+    int issued_ticket = current_ticket;
+    current_ticket += TICKET_STEP;
+    return issued_ticket;
 }
 
+/* Compute total season fee from base fee and per-hectare rate */
 double season_fee(double hectares)
 {
-    return 0.0; /* TODO */
+    return FEE_BASE + FEE_HA * hectares;
 }
 
-void print_stars(int count)
+/* Print n asterisks on a single line followed by a newline */
+void print_stars(int n)
 {
-    /* TODO */
+    for (int i = 0; i < n; i++) {
+        putchar('*');
+    }
+    putchar('\n');
 }
