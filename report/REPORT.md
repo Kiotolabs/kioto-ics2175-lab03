@@ -1,33 +1,32 @@
-# ICS 2175 Lab 03 Report
+# ICS 2175 LAB 03 REPORT
 
 **Name:** Lewis Kiai Churu  
 **Registration Number:** ENB211-0006/2025  
 **GitHub Username:** lewiskiai49-byte  
-**GitHub Email:** lewiskiai49@gmail.com  
+**Email:** lewiskiai49@gmail.com  
 
 **Fork URL:** https://github.com/lewiskiai49-byte/kioto-ics2175-lab03  
-**Pull Request URL:** [Insert your pull request URL after creating the pull request]
+**Pull Request URL:** https://github.com/Kiotolabs/kioto-ics2175-lab03/pull/53
 
 ## 1. Objective
 
-The objective of this practical was to develop and improve my understanding of C programming through practical exercises covering variables, constants, data types, type conversion, operators, conditional statements, loops, nested loops, functions, scope and recursion.
+The objective of this practical was to develop my understanding of C programming through practical exercises covering variables, constants, data types, type conversion, operators, conditional statements, loops, nested loops, functions, scope and recursion.
 
-The lab also aimed to develop my skills in using Git and GitHub for version control, testing programs using GCC and following a structured programming workflow.
+The lab also aimed to improve my skills in compiling, testing, debugging and managing programming projects using Git and GitHub.
 
 ## 2. Environment
 
-The following software and tools were used:
+The following tools and software were used:
 
-- **Operating System:** Windows 11 (running Ubuntu through WSL).
-- **Linux Distribution:** Ubuntu 26.04.1 LTS (Resolute).
-- **Programming Language:** C.
-- **Compiler:** GCC 15.2.0.
-- **Code Editor/IDE:** Code::Blocks.
-- **Version Control:** Git.
-- **Repository Hosting:** GitHub.
-- **Terminal:** Ubuntu terminal through WSL.
+- Operating System: Windows with Ubuntu through WSL.
+- Linux Distribution: Ubuntu 26.04.1 LTS.
+- Programming Language: C.
+- Compiler: GCC 15.2.0.
+- Version Control: Git.
+- Repository Hosting: GitHub.
+- Terminal: Ubuntu terminal through WSL.
 
-**Git Configuration:**
+**Git configuration:**
 - Name: Lewis Kiai Churu
 - Email: lewiskiai49@gmail.com
 - GitHub Username: lewiskiai49-byte
@@ -36,49 +35,47 @@ The following software and tools were used:
 
 ### Week 5 – Variables, Constants and Data Conversion
 
-**What I saw:** I had to ensure that rainfall measurements were converted correctly into different units.
+**What I saw:** The program needed to convert rainfall measurements into different units.
 
-**Why it happened:** The challenge was applying the correct conversion formulas and using the appropriate data types.
+**Why:** I needed to apply the correct conversion formulas and data types.
 
-**How I fixed it:** I reviewed the formulas and checked the calculations to ensure that the program produced the correct output.
+**How I fixed it:** I reviewed the formulas and tested the calculations to ensure accurate output.
 
 ### Week 6 – Operators and Expressions
 
-**What I saw:** The public grader indicated that my program was missing a compound assignment operator.
+**What I saw:** The grader indicated that my program was missing a compound assignment operator.
 
-**Why it happened:** I had calculated the subtotal using a normal addition expression instead of demonstrating compound assignment.
+**Why:** I had calculated the subtotal using ordinary addition instead of compound assignment.
 
-**How I fixed it:** I changed the calculation to use `+=` when adding the fertilizer and labour costs to the subtotal.
+**How I fixed it:** I used the `+=` operator to add fertilizer and labour costs to the subtotal.
 
 ### Week 7 – Conditional Statements and Switch
 
-**What I saw:** The menu-driven program required different conversions depending on the selected letter.
+**What I saw:** The menu-driven program needed to perform different conversions depending on the selected option.
 
-**Why it happened:** Each menu choice needed to be mapped to the correct conversion operation.
+**Why:** Each menu choice had to correspond to the correct operation.
 
-**How I fixed it:** I used a switch statement to handle the menu choices and provide the appropriate conversion result.
+**How I fixed it:** I used a switch statement to handle the menu choices and produce the correct conversion.
 
 ### Week 8 – Loops and Nested Loops
 
-**What I saw:** The rainfall program needed to process several readings, while the table program needed to generate rows and columns.
+**What I saw:** The rainfall program needed to process multiple readings, while the table program needed to generate rows and columns.
 
-**Why it happened:** The programs required correct loop conditions, accumulation and termination.
+**Why:** The programs required correct loop conditions, accumulation and termination.
 
-**How I fixed it:** I used a sentinel-controlled loop for rainfall readings and nested loops for generating the multiplication table.
+**How I fixed it:** I used a sentinel-controlled loop for rainfall readings and nested loops for generating the table.
 
 ### Week 9 – Functions, Scope and Recursion
 
-**What I saw:** The functions exercise required calculations such as factorials, plot areas, tank volumes and ticket generation.
+**What I saw:** The exercises required functions for factorials, plot areas, tank volumes and ticket generation.
 
-**Why it happened:** Each function needed to return the correct value, while recursive functions and static variables required careful handling.
+**Why:** Each function needed to return the correct result, while recursion and static variables required careful implementation.
 
-**How I fixed it:** I implemented separate functions for each task, used recursion for factorial calculations and a static variable to maintain ticket numbers.
+**How I fixed it:** I implemented separate functions, used recursion for factorial calculations and a static variable to maintain ticket numbers.
 
 ## 4. Two Tracing Questions: How I Worked Out the Answers by Hand
 
 ### Question 1
-
-Given:
 
 ```c
 int x = 4;
@@ -88,42 +85,54 @@ x -= x % 5;
 printf("%d", x);
 ```
 
-Working:
+**Working:**
 
-1. Initially, `x = 4`.
-2. `x += 2` gives `x = 6`.
-3. `x *= 2` gives `x = 12`.
-4. `x % 5` gives `2`.
-5. `x -= 2` gives `x = 10`.
+1. Initial value: x = 4.
+2. x += 2 gives 6.
+3. x *= 2 gives 12.
+4. 12 % 5 gives 2.
+5. x -= 2 gives 10.
 
 **Final answer: 10**
 
 ### Question 2
-
-Given:
 
 ```c
 int r = 20 + 6 * 10 % 5 - 33 / 6;
 printf("%d", r);
 ```
 
-Working:
+**Working:**
 
-1. Multiplication: `6 * 10 = 60`.
-2. Modulus: `60 % 5 = 0`.
-3. Integer division: `33 / 6 = 5`.
-4. Addition and subtraction: `20 + 0 - 5 = 15`.
+1. 6 × 10 = 60.
+2. 60 % 5 = 0.
+3. 33 / 6 = 5 (integer division).
+4. 20 + 0 − 5 = 15.
 
 **Final answer: 15**
 
 ## 5. Reflection
 
-This lab improved my understanding of C programming and helped me gain practical experience in writing, compiling and testing programs.
+This lab improved my understanding of C programming and gave me practical experience in writing, compiling and testing programs.
 
-The most challenging parts were understanding the order of operations, applying conditional statements correctly, working with loops and implementing functions involving recursion and static variables.
+The most challenging parts were understanding operator precedence, applying conditional statements, working with loops and implementing functions involving recursion and static variables.
 
 I also learned the importance of testing programs against expected outputs and following the requirements of an automated grader.
 
-If I were to do the lab again, I would start testing each program earlier, use meaningful variable names, include comments throughout my code and make regular Git commits as I progress.
+If I were to do the lab again, I would begin testing earlier, use meaningful variable names, add comments throughout my code and make regular Git commits as I progress.
 
-Overall, the lab improved my programming, debugging and version-control skills.
+Overall, the practical improved my programming, debugging and version-control skills.
+
+## 6. Submission and Testing
+
+All eight C programs compiled successfully using GCC 15.2.0.
+
+The public autograder returned **100/100 marks**.
+
+Three Git commits were created and pushed successfully to my student branch.
+
+**Pull Request:** https://github.com/Kiotolabs/kioto-ics2175-lab03/pull/53
+
+**Submitted by:** Lewis Kiai Churu  
+**Registration Number:** ENB211-0006/2025  
+**Email:** lewiskiai49@gmail.com
