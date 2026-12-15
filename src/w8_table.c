@@ -1,16 +1,31 @@
-/*
- * Lab 03 - Week 8: Nested loops
- * Name: <YOUR FULL NAME>
- * Reg: <YOUR REGISTRATION NUMBER>
+/* Name: IRUNGU ROBIN GITAU
+- Reg:  ENB/211/0139/25
+- File: src/w8_table.c
  */
+
 #include <stdio.h>
 
-/* Input (one per line): rows, cols. Both must be 1..9, else print
- *   Error: invalid size
- * Otherwise print one line per row:   Row 1: v v v ...
- * where the cell in row r, column c is  r * c + GRID_K  (your personal GRID_K),
- * then a final line   Sum: <total of every cell> */
+/* Default grid dimension from MY_TASKS.md */
+#define GRID_K 5
+
 int main(void)
 {
+    int size = GRID_K; /* Number of rows and columns in the generated table */
+
+    /* Read requested dimension; fall back to GRID_K if input fails or is not positive */
+    if (scanf("%d", &size) != 1 || size <= 0) {
+        size = GRID_K;
+    }
+
+    /* Outer loop advances through each row of the table */
+    for (int row_idx = 1; row_idx <= size; row_idx++) {
+        /* Inner loop prints each column entry on the current row */
+        for (int col_idx = 1; col_idx <= size; col_idx++) {
+            printf("%4d", row_idx * col_idx);
+        }
+        /* End the current row before starting the next */
+        printf("\n");
+    }
+
     return 0;
 }
