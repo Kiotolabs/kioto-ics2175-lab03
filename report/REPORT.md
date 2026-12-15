@@ -2,7 +2,7 @@
 
 **Name / Reg / GitHub:** BENEDICT MBATI / ENB/211/0056/2025 / nyamanyabenedict-cyber  
 **Fork URL:** https://github.com/nyamanyabenedict-cyber/kioto-ics2175-lab03  
-**Pull Request URL:** https://github.com/Kiotolabs/kioto-ics2175-lab03/pull/68 
+**Pull Request URL:** https://github.com/Kiotolabs/kioto-ics2175-lab03/pull/70 
 
 ## 1. Objective
 The objective of Lab 03 (Weeks 5–9) was to build foundational C programming skills across core structured programming concepts using personalized task parameters (`MY_TASKS.md`). Specifically, the lab covered:
