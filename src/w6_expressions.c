@@ -1,18 +1,17 @@
 /*
- * Lab 03 - Week 6: Operators and expressions
- * Name: BENEDICT MBATI
- * Reg: ENB/211/0056/2025/
+- Lab 03 - Week 6: Operators and expressions
+- Name: BENEDICT MBATI
+- Reg: ENB/211/0056/2025
  */
 #include <stdio.h>
 
 /* Input (one per line): seeds_kg (int), fert_bags (int), labour_hours (double).
- * Your personal constants: SEED_PRICE, FERT_PRICE, LABOUR_RATE, PACK_KG.
- * Print (money with 2 decimals):
- *   Seed_cost, Fert_cost, Labour_cost, Subtotal,
- *   VAT (16% of Subtotal), Total (Subtotal + VAT),
- *   Packs (seeds_kg / PACK_KG), Spare_kg (seeds_kg % PACK_KG)
- * Build the Subtotal with a compound assignment such as  subtotal += ... */
-#include <stdio.h>
+- Your personal constants: SEED_PRICE, FERT_PRICE, LABOUR_RATE, PACK_KG.
+- Print (money with 2 decimals):
+-   Seed_cost, Fert_cost, Labour_cost, Subtotal,
+-   VAT (16% of Subtotal), Total (Subtotal + VAT),
+-   Packs (seeds_kg / PACK_KG), Spare_kg (seeds_kg % PACK_KG)
+- Build the Subtotal with a compound assignment such as  subtotal += ... */
 
 int main(void) {
     /* Personal constants for w6_expressions */
@@ -30,7 +29,7 @@ int main(void) {
         return 1;
     }
 
-    if (seeds_kg < 0 || fert_bags < 0 || labour_hours < 0) {
+    if (seeds_kg < 0 || fert_bags < 0 || labour_hours < 0.0) {
         printf("Error: invalid input\n");
         return 1;
     }
