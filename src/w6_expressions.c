@@ -15,10 +15,10 @@
 
 int main(void) {
     /* Personal constants for w6_expressions */
-    const double SEED_PRICE = 82.0;
-    const double FERT_PRICE = 1700.0;
-    const double LABOUR_RATE = 48.0;
-    const int PACK_KG = 14;
+    const double SEED_PRICE = 64.0;
+    const double FERT_PRICE = 1800.0;
+    const double LABOUR_RATE = 43.5;
+    const int PACK_KG = 9;
 
     int seeds_kg, fert_bags;
     double labour_hours;
