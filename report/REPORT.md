@@ -6,7 +6,7 @@
 **Registration Number:** ENB211-0111/2025  
 **GitHub Username:** clintonyugo-ops  
 **Fork URL:** https://github.com/clintonyugo-ops/kioto-ics2175-lab03  
-**Pull Request URL:** To be added after creating the pull request.
+**Pull Request URL:** https://github.com/Kiotolabs/kioto-ics2175-lab03/pull/49
 
 ## 1. Objective
 
@@ -32,6 +32,25 @@ I used GCC with the following compilation options to check my programs:
 `-std=c11 -Wall -Wextra -Werror`
 
 These options helped identify errors and compiler warnings during development.
+
+### 2.1 Program Testing and Validation
+
+I compiled and tested all eight C programming exercises. I used normal inputs, zero values, boundary values and invalid inputs to check how the programs responded.
+
+The programs tested were:
+
+1. `w5_conversion.c` – rainfall conversion.
+2. `w5_types.c` – data types, casting and validation.
+3. `w6_expressions.c` – operators and expressions.
+4. `w7_moisture.c` – moisture classification and irrigation decisions.
+5. `w7_menu.c` – menu-based conversions using switch statements.
+6. `w8_rainfall.c` – sentinel-controlled rainfall calculations.
+7. `w8_table.c` – nested loops and table generation.
+8. `functions.c` – functions, scope and recursion.
+
+The seven standalone programs produced the expected results in the manual test cases. The functions source file also compiled successfully using GCC. The public laboratory grader awarded full marks in all eight programming sections.
+
+**Public grader result: 98/100 marks.**
 
 ## 3. One Bug I Hit Per Week (Weeks 5–9)
 
@@ -123,6 +142,8 @@ Using Git and GitHub helped me understand how to manage source files, create bra
 
 In future programming tasks, I would plan my solutions before writing code, add comments as I develop the programs and test each function separately. This would make debugging easier and improve the quality of my work.
 
-## Conclusion
+## 6. Conclusion
 
-The laboratory improved my understanding of C programming concepts from Weeks 5–9. I successfully developed and tested the required programs and used the public laboratory grader to check my work.
+The laboratory improved my understanding of C programming concepts from Weeks 5–9. I developed and tested all eight required programming exercises and used the public laboratory grader to validate my work.
+
+The public grader awarded 98 out of 100 marks. This practical exercise improved my programming, debugging, testing and GitHub version-control skills.
