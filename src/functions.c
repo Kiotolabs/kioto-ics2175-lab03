@@ -1,14 +1,14 @@
 /*
- * Lab 03 - Week 9: Functions, scope and recursion
- * Name: BENEDICT MBATI
- * Reg: ENB/211/0056/2025
+- Lab 03 - Week 9: Functions, scope and recursion
+- Name: BENEDICT MBATI
+- Reg: ENB/211/0056/2025
  */
 #include <stdio.h>
 #include "functions.h"
 
 /* Implement every function declared in include/functions.h.
- * No main(), no scanf here - the trusted harness calls your functions.
- * Personal constants: TICKET_START, TICKET_STEP, FEE_BASE, FEE_HA. */
+- No main(), no scanf here - the trusted harness calls your functions.
+- Personal constants: TICKET_START, TICKET_STEP, FEE_BASE, FEE_HA. */
 
 #ifndef KIOTO_PI
 #define KIOTO_PI 3.14159265358979323846
@@ -45,14 +45,14 @@ long factorial(int n)
     if (n <= 1) {
         return 1;
     }
-    return n * factorial(n - 1);
+    return (long)n * factorial(n - 1);
 }
 
 int next_ticket(void)
 {
-    const int TICKET_START = 120;
-    const int TICKET_STEP = 8;
-    static int current = TICKET_START;
+    const int TICKET_START = 730;
+    const int TICKET_STEP = 9;
+    static int current = 730;
 
     int issued = current;
     current += TICKET_STEP;
@@ -61,8 +61,8 @@ int next_ticket(void)
 
 double season_fee(double hectares)
 {
-    const double FEE_BASE = 1400.0;
-    const double FEE_HA = 350.0;
+    const double FEE_BASE = 1800.0;
+    const double FEE_HA = 400.0;
 
     return FEE_BASE + FEE_HA * hectares;
 }
