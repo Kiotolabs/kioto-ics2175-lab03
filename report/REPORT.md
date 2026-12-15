@@ -1,10 +1,14 @@
 # ICS 2175 Lab 03 Report
 
-**Name / Reg / GitHub:** Jesse Omondi / ENB211-0124/2025 / jumajakes01-lgtm
+**Name:** Jesse Omondi
+
+**Registration Number:** ENB211-0124/2025
+
+**GitHub:** jumajakes01-lgtm
 
 **Fork URL:** https://github.com/jumajakes01-lgtm/kioto-ics2175-lab03
 
-**Pull request URL:** https://github.com/Kiotolabs/kioto-ics2175-lab03/pull/47
+**Pull Request URL:** https://github.com/Kiotolabs/kioto-ics2175-lab03/pull/47
 
 ## 1. Objective
 
@@ -24,7 +28,7 @@ The objective of this laboratory was to develop practical skills in C programmin
 
 **Week 5 – Variables, constants and data types**
 
-An issue was obtaining an accurate average when dividing two integers. Integer division removes the fractional part. I corrected this by converting the total to `double` before division. I also used the remainder operator to determine whether an additional storage bag was required.
+I initially obtained an inaccurate average because integer division discarded the fractional part. I corrected this by converting the total to `double` before division. I also used the remainder operator to determine whether an additional storage bag was required.
 
 **Week 6 – Operators and expressions**
 
