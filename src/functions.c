@@ -14,6 +14,7 @@
 #define KIOTO_PI 3.14159265358979323846
 #endif
 
+/* Compute rectangular plot area */
 double plot_area(double length, double width)
 {
     return length * width;
@@ -40,8 +41,12 @@ int clamp_pct(int value)
     return value;
 }
 
+/* Return -1 for negative inputs; otherwise compute n! recursively */
 long factorial(int n)
 {
+    if (n < 0) {
+        return -1;
+    }
     if (n <= 1) {
         return 1;
     }
@@ -53,6 +58,12 @@ int next_ticket(void)
     const int TICKET_START = 730;
     const int TICKET_STEP = 9;
     static int current = 730;
+    static int initialized = 0;
+
+    if (!initialized) {
+        current = TICKET_START;
+        initialized = 1;
+    }
 
     int issued = current;
     current += TICKET_STEP;
