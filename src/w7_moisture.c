@@ -16,10 +16,10 @@
 
 int main(void) {
     /* Personal constants for w7_moisture */
-    const int T_DRY = 22;
-    const int T_LOW = 34;
+    const int T_DRY = 24;
+    const int T_LOW = 40;
     const int T_ADEQ = 58;
-    const int TEMP_MIN = 33;
+    const int TEMP_MIN = 34;
 
     int moisture, temperature;
 
