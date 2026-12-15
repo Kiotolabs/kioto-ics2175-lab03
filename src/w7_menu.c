@@ -1,16 +1,16 @@
 /*
- * Lab 03 - Week 7: Menu with switch
- * Name: BENEDICT MBATI
- * Reg: ENB/211/0056/2025
+- Lab 03 - Week 7: Menu with switch
+- Name: BENEDICT MBATI
+- Reg: ENB/211/0056/2025
  */
 #include <stdio.h>
 
 /* Input (one per line): a menu letter (char), then a value (double).
- * Your three personal letters are in MY_TASKS.md. Upper AND lower case work.
- *   letter 1: Celsius -> Fahrenheit   (c * 9 / 5 + 32)
- *   letter 3: hectares -> acres       (ha * 2.47105)
- * Print "Result: <value, 2 decimals>". Any other letter: "Error: invalid
- *   letter 2: millimetres -> inches   (mm / 25.4) choice". */
+- Your three personal letters are in MY_TASKS.md. Upper AND lower case work.
+-   letter 1: Celsius -> Fahrenheit   (c * 9 / 5 + 32)
+-   letter 3: hectares -> acres       (ha * 2.47105)
+- Print "Result: <value, 2 decimals>". Any other letter: "Error: invalid
+-   letter 2: millimetres -> inches   (mm / 25.4) choice". */
 #include <ctype.h>
 
 int main(void) {
