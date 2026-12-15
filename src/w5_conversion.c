@@ -14,9 +14,11 @@
 - On bad input print "Error: invalid input" and stop. */
 
 int main(void) {
-    const double PLOT_HA = 7.0;
+    /* Personal plot area constant in hectares */
+    const double PLOT_HA = 6.1;
     double mm;
 
+    /* Read rainfall in millimetres and validate input */
     if (scanf("%lf", &mm) != 1) {
         printf("Error: invalid input\n");
         return 1;
