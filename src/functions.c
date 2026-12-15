@@ -1,51 +1,87 @@
 /*
- * Lab 03 - Week 9: Functions, scope and recursion
- * Name: <YOUR FULL NAME>
- * Reg: <YOUR REGISTRATION NUMBER>
+- Lab 03 - Week 9: Functions, scope and recursion
+- Name: BENEDICT MBATI
+- Reg: ENB/211/0056/2025
  */
 #include <stdio.h>
 #include "functions.h"
 
 /* Implement every function declared in include/functions.h.
- * No main(), no scanf here - the trusted harness calls your functions.
- * Personal constants: TICKET_START, TICKET_STEP, FEE_BASE, FEE_HA. */
+- No main(), no scanf here - the trusted harness calls your functions.
+- Personal constants: TICKET_START, TICKET_STEP, FEE_BASE, FEE_HA. */
 
+#ifndef KIOTO_PI
+#define KIOTO_PI 3.14159265358979323846
+#endif
+
+/* Compute rectangular plot area */
 double plot_area(double length, double width)
 {
-    return 0.0; /* TODO */
+    return length * width;
 }
 
 double tank_volume(double radius, double height)
 {
-    return 0.0; /* TODO: KIOTO_PI * r * r * h, then x 1000 for litres */
+    return KIOTO_PI * radius * radius * height * 1000.0;
 }
 
 double average3(double first, double second, double third)
 {
-    return 0.0; /* TODO */
+    return (first + second + third) / 3.0;
 }
 
 int clamp_pct(int value)
 {
-    return 0; /* TODO */
+    if (value < 0) {
+        return 0;
+    }
+    if (value > 100) {
+        return 100;
+    }
+    return value;
 }
 
+/* Return -1 for negative inputs; otherwise compute n! recursively */
 long factorial(int n)
 {
-    return 0; /* TODO: recursion required */
+    if (n < 0) {
+        return -1;
+    }
+    if (n <= 1) {
+        return 1;
+    }
+    return (long)n * factorial(n - 1);
 }
 
 int next_ticket(void)
 {
-    return 0; /* TODO: a static local keeps its value between calls */
+    const int TICKET_START = 730;
+    const int TICKET_STEP = 9;
+    static int current = 730;
+    static int initialized = 0;
+
+    if (!initialized) {
+        current = TICKET_START;
+        initialized = 1;
+    }
+
+    int issued = current;
+    current += TICKET_STEP;
+    return issued;
 }
 
 double season_fee(double hectares)
 {
-    return 0.0; /* TODO */
+    const double FEE_BASE = 1800.0;
+    const double FEE_HA = 400.0;
+
+    return FEE_BASE + FEE_HA * hectares;
 }
 
 void print_stars(int count)
 {
-    /* TODO */
+    for (int i = 0; i < count; i++) {
+        putchar('*');
+    }
+    putchar('\n');
 }
