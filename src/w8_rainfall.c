@@ -14,9 +14,9 @@
 
 int main(void) {
     /* Personal constants for w8_rainfall */
-    const double SENTINEL = -3.0;
-    const double CAP_MM = 160.0;
-    const double WET_MM = 5.0;
+    const double SENTINEL = -5.0;
+    const double CAP_MM = 200.0;
+    const double WET_MM = 7.0;
 
     double val;
     int valid_days = 0;
