@@ -1,51 +1,96 @@
 /*
  * Lab 03 - Week 9: Functions, scope and recursion
- * Name: <YOUR FULL NAME>
- * Reg: <YOUR REGISTRATION NUMBER>
+ * Name: JOHN MAINA MACHARIA
+ * Reg: ENB211-0011/2023
  */
+
 #include <stdio.h>
 #include "functions.h"
 
-/* Implement every function declared in include/functions.h.
- * No main(), no scanf here - the trusted harness calls your functions.
- * Personal constants: TICKET_START, TICKET_STEP, FEE_BASE, FEE_HA. */
+/* Personal constants */
+#define TICKET_START 1000
+#define TICKET_STEP  1
+#define FEE_BASE     500
+#define FEE_HA       200
 
+
+/* 1. Calculate plot area */
 double plot_area(double length, double width)
 {
-    return 0.0; /* TODO */
+    return length * width;
 }
 
+
+/* 2. Calculate cylindrical tank volume in litres */
 double tank_volume(double radius, double height)
 {
-    return 0.0; /* TODO: KIOTO_PI * r * r * h, then x 1000 for litres */
+    return KIOTO_PI * radius * radius * height * 1000;
 }
 
+
+/* 3. Calculate average of three numbers */
 double average3(double first, double second, double third)
 {
-    return 0.0; /* TODO */
+    return (first + second + third) / 3.0;
 }
 
+
+/* 4. Restrict percentage between 0 and 100 */
 int clamp_pct(int value)
 {
-    return 0; /* TODO */
+    if (value < 0)
+        return 0;
+
+    else if (value > 100)
+        return 100;
+
+    else
+        return value;
 }
 
+
+/* 5. Calculate factorial using recursion */
 long factorial(int n)
 {
-    return 0; /* TODO: recursion required */
+    if (n < 0)
+        return -1;
+
+    if (n == 0 || n == 1)
+        return 1;
+
+    return n * factorial(n - 1);
 }
 
+
+/* 6. Generate ticket numbers using static variable */
 int next_ticket(void)
 {
-    return 0; /* TODO: a static local keeps its value between calls */
+    static int ticket = TICKET_START;
+
+    int current = ticket;
+
+    ticket += TICKET_STEP;
+
+    return current;
 }
 
+
+/* 7. Calculate seasonal fee */
 double season_fee(double hectares)
 {
-    return 0.0; /* TODO */
+    return FEE_BASE + FEE_HA * hectares;
 }
 
+
+/* 8. Print stars followed by newline */
 void print_stars(int count)
 {
-    /* TODO */
+    int i;
+
+    for (i = 0; i < count; i++)
+    {
+        printf("*");
+    }
+
+    printf("\n");
 }
